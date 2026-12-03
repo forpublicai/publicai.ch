@@ -2,7 +2,12 @@ import type { Config } from "@react-router/dev/config";
 import { discoverContent, missingLocales } from "./src/lib/content-discovery";
 import { buildConfig } from "./src/lib/seo-config-loader";
 import { sitemapUrls, robotsTxt } from "./src/lib/seo";
-import { verifyInternalLinks, collectConfigExternalLinks, extractMdxInternalLinks } from "./src/lib/link-verification";
+import {
+  verifyInternalLinks,
+  collectConfigExternalLinks,
+  extractMdxInternalLinks,
+  extractMdxAssetLinks,
+} from "./src/lib/link-verification";
 import {
   newsIndexSitemapUrls,
   newsIndexPath,
@@ -15,7 +20,7 @@ import {
 } from "./src/lib/news";
 import { LOCALES, type Locale } from "./src/lib/config";
 import { crawlReachability, prerenderedPagePaths, hygieneViolations } from "./src/lib/build-gates";
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { resolve } from "node:path";
 
 // Default flat-slug URL path (mirrors seo.ts defaultSlugPath; a local copy
@@ -108,6 +113,11 @@ export default {
       for (const link of extractMdxInternalLinks(source, page.file)) {
         if (!slugSet.has(link.target)) {
           mdxFailures.push(`- ${page.file}: internal link target "${link.target}" does not resolve`);
+        }
+      }
+      for (const link of extractMdxAssetLinks(source, page.file)) {
+        if (!existsSync(resolve(root, "public", ...link.target.split("/").filter(Boolean)))) {
+          mdxFailures.push(`- ${page.file}: asset link target "${link.target}" does not exist in public/`);
         }
       }
     }
