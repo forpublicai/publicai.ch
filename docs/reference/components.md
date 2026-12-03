@@ -195,6 +195,8 @@ Number tiles for key figures, rendered as a description list.
 
 Markdown links beginning with `/` are site-internal slugs and receive the current section's language prefix automatically: `[unsere Mission](/mission)` inside a `de` section renders `/de/mission/`. Writing the prefix explicitly (`/de/mission/`) is also valid. Links with `http(s)`, `mailto:` or `#` schemes are left untouched. An internal target that does not resolve to a page fails the build naming the file; the same gate also checks `CTA to=` and `LinkRow` targets.
 
+Links to static files under `/assets/` (for example `[the paper](/assets/downloads/paper.pdf)`) are not page slugs and get no language prefix; the build instead checks that the file exists in `public/` and fails naming the MDX file if it does not.
+
 ## See also
 
 - [Add or edit a page](../how-to/add-or-edit-a-page.md) places components in the editing workflow.

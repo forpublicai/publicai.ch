@@ -74,14 +74,31 @@ export type MdxInternalLink = { file: string; target: string };
 // http(s):, mailto:, # targets are NOT internal (left untouched, same rule).
 export function extractMdxInternalLinks(body: string, file: string): MdxInternalLink[] {
   const targets: MdxInternalLink[] = [];
-  // Markdown links
+  // Markdown links (static files under /assets/ are checked separately)
   for (const match of body.matchAll(/\[([^\]]*)\]\(([^)\s]+)\)/g)) {
     const target = match[2];
-    if (target.startsWith("/")) targets.push({ file, target: cleanSlug(target) });
+    if (target.startsWith("/") && !isAssetPath(target)) targets.push({ file, target: cleanSlug(target) });
   }
   // CTA to= (JSX attr + object-prop forms; catches LinkRow's nested `to:` too)
   for (const match of body.matchAll(/\bto(?:=|\s*:\s*)"([^"]+)"/g)) {
     targets.push({ file, target: cleanSlug(match[1]) });
+  }
+  return targets;
+}
+
+// A site-absolute link to a static file served from public/assets/.
+function isAssetPath(target: string): boolean {
+  return target.startsWith("/assets/");
+}
+
+// Extract Markdown links to static files (`[paper](/assets/downloads/x.pdf)`).
+// These are not page slugs: the build checks that the file exists in public/.
+// Query strings and fragments are dropped from the returned path.
+export function extractMdxAssetLinks(body: string, file: string): MdxInternalLink[] {
+  const targets: MdxInternalLink[] = [];
+  for (const match of body.matchAll(/\[([^\]]*)\]\(([^)\s]+)\)/g)) {
+    const target = match[2];
+    if (isAssetPath(target)) targets.push({ file, target: target.replace(/[?#].*$/, "") });
   }
   return targets;
 }
