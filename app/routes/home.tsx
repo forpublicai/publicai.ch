@@ -1,8 +1,8 @@
 // Home page: the ONLY hand-coded page, composed of independent
-// sections in src/sections/home/ — mockup order: Hero → NationalDialog →
-// ShareOffer → WhyCooperative → NewsTeaser → ApertusSection → Newsletter →
-// Faq. Removing a section = removing its import + JSX line; nothing else
-// changes.
+// sections in src/sections/home/ — order: Hero → NewsTeaser →
+// NationalDialog → ShareOffer → WhyCooperative → ApertusSection →
+// Newsletter → Faq. Removing a section = removing its import + JSX line;
+// nothing else changes.
 // Locale derives from the URL.
 import { useLocation } from "react-router";
 import type { MetaFunction } from "react-router";
@@ -30,10 +30,10 @@ export default function Home() {
   return (
     <>
       <Hero locale={locale} />
+      <NewsTeaser locale={locale} />
       <NationalDialog locale={locale} />
       <ShareOffer locale={locale} />
       <WhyCooperative locale={locale} />
-      <NewsTeaser locale={locale} />
       <ApertusSection locale={locale} />
       <Newsletter locale={locale} />
       <Faq locale={locale} />

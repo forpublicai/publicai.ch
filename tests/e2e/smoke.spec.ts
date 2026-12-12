@@ -34,10 +34,20 @@ test.describe("smoke: key pages", () => {
     await expect(page.locator(".mdx-body")).not.toBeEmpty();
   });
 
-  test("team page shows the nine founding-team members", async ({ page }) => {
+  test("team page shows the founding team and the student chapter lead", async ({ page }) => {
     await page.goto("/de/team/");
     const cards = page.locator(".mdx-body .team-card");
-    expect(await cards.count()).toBe(9);
+    expect(await cards.count()).toBe(10);
+    await expect(page.locator(".mdx-body h2", { hasText: "Student Chapter Leads" })).toBeVisible();
+    const leadCard = page.locator(".mdx-body .team-card", { hasText: "Joshua Vargas" });
+    await expect(leadCard.locator(".team-card__role")).toHaveText("ETH Zürich");
+  });
+
+  test("header Demo Chat button links out to ask.publicai.ch", async ({ page }) => {
+    await page.goto("/");
+    const cta = page.locator(".site-header__actions a.site-header__cta").first();
+    await expect(cta).toContainText("Demo Chat");
+    await expect(cta).toHaveAttribute("href", "https://ask.publicai.ch");
   });
 
   test("author routes respect the release switch", async ({ page }) => {

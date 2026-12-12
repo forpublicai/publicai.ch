@@ -53,13 +53,23 @@
     "utility": [
       {
         "label": {
+          "de": "Public AI Inference Utility",
+          "en": "Public AI Inference Utility",
+          "fr": "Public AI Inference Utility",
+          "it": "Public AI Inference Utility",
+          "rm": "Public AI Inference Utility"
+        },
+        "url": "https://publicai.co"
+      },
+      {
+        "label": {
           "de": "Public AI Network",
           "en": "Public AI Network",
           "fr": "Public AI Network",
           "it": "Public AI Network",
           "rm": "Public AI Network"
         },
-        "url": "https://publicai.co"
+        "url": "https://publicai.network/"
       },
       {
         "label": {
@@ -80,6 +90,18 @@
           "rm": "Contact"
         },
         "page": "contact"
+      }
+    ],
+    "cta": [
+      {
+        "label": {
+          "en": "Demo Chat",
+          "de": "Demo Chat",
+          "fr": "Demo Chat",
+          "it": "Demo Chat",
+          "rm": "Demo Chat"
+        },
+        "url": "https://ask.publicai.ch"
       }
     ]
   },

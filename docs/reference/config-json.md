@@ -26,7 +26,7 @@ The repository's own `config.json` is the live example of everything in this ref
 {
   "site":    { "name": LocalizedString, "canonicalBase": "https://publicai.ch",
                "defaultLocale": "en", "locales": ["en", "de", "fr", "it", "rm"] },
-  "menus":   { "main": MenuItem[], "utility": MenuItem[], "cta": MenuItem? },
+  "menus":   { "main": MenuItem[], "utility": MenuItem[], "cta": MenuItem[]? (max 2) },
   "footer":  { "tagline": LocalizedString?, "columns": [{ "title": LocalizedString, "items": MenuItem[] }],
                "copyright": LocalizedString },
   "pages":   { "excluded": string[], "redirects": [{ "from": string, "to": string }] },
@@ -54,7 +54,7 @@ The repository's own `config.json` is the live example of everything in this ref
 | --------- | ---------------- | ------------------------------------------------------------------------------------------- |
 | `main`    | MenuItem array   | The main header menu.                                                                        |
 | `utility` | MenuItem array   | The smaller utility row above the main menu.                                                 |
-| `cta`     | MenuItem, optional | The single red pill button on the header's right; typically a `page` target.              |
+| `cta`     | MenuItem array (max 2), optional | Header pill buttons on the right; the first renders as the primary (red) pill, a second as an outline pill. On mobile they fold into the menu panel. Typically a `page` target (e.g. `members`) plus an external `url` (e.g. Demo Chat). |
 
 ### `footer`
 

@@ -362,6 +362,7 @@
   </url>
   <url>
     <loc>https://publicai.ch/apertus/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://publicai.ch/apertus/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://publicai.ch/de/apertus/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://publicai.ch/fr/apertus/"/>
@@ -371,6 +372,7 @@
   </url>
   <url>
     <loc>https://publicai.ch/de/apertus/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://publicai.ch/apertus/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://publicai.ch/de/apertus/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://publicai.ch/fr/apertus/"/>
@@ -380,6 +382,7 @@
   </url>
   <url>
     <loc>https://publicai.ch/fr/apertus/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://publicai.ch/apertus/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://publicai.ch/de/apertus/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://publicai.ch/fr/apertus/"/>
@@ -389,6 +392,7 @@
   </url>
   <url>
     <loc>https://publicai.ch/it/apertus/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://publicai.ch/apertus/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://publicai.ch/de/apertus/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://publicai.ch/fr/apertus/"/>
@@ -398,6 +402,7 @@
   </url>
   <url>
     <loc>https://publicai.ch/rm/apertus/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://publicai.ch/apertus/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://publicai.ch/de/apertus/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://publicai.ch/fr/apertus/"/>
@@ -799,5 +804,55 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://publicai.ch/it/news/2026-11-25-amtsposcht/"/>
     <xhtml:link rel="alternate" hreflang="rm" href="https://publicai.ch/rm/news/2026-11-25-amtsposcht/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://publicai.ch/news/2026-11-25-amtsposcht/"/>
+  </url>
+  <url>
+    <loc>https://publicai.ch/news/2026-12-06-what-if-ai-belonged-to-all-of-us/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://publicai.ch/news/2026-12-06-what-if-ai-belonged-to-all-of-us/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://publicai.ch/de/news/2026-12-06-what-if-ai-belonged-to-all-of-us/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://publicai.ch/fr/news/2026-12-06-what-if-ai-belonged-to-all-of-us/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://publicai.ch/it/news/2026-12-06-what-if-ai-belonged-to-all-of-us/"/>
+    <xhtml:link rel="alternate" hreflang="rm" href="https://publicai.ch/rm/news/2026-12-06-what-if-ai-belonged-to-all-of-us/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://publicai.ch/news/2026-12-06-what-if-ai-belonged-to-all-of-us/"/>
+  </url>
+  <url>
+    <loc>https://publicai.ch/de/news/2026-12-06-what-if-ai-belonged-to-all-of-us/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://publicai.ch/news/2026-12-06-what-if-ai-belonged-to-all-of-us/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://publicai.ch/de/news/2026-12-06-what-if-ai-belonged-to-all-of-us/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://publicai.ch/fr/news/2026-12-06-what-if-ai-belonged-to-all-of-us/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://publicai.ch/it/news/2026-12-06-what-if-ai-belonged-to-all-of-us/"/>
+    <xhtml:link rel="alternate" hreflang="rm" href="https://publicai.ch/rm/news/2026-12-06-what-if-ai-belonged-to-all-of-us/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://publicai.ch/news/2026-12-06-what-if-ai-belonged-to-all-of-us/"/>
+  </url>
+  <url>
+    <loc>https://publicai.ch/fr/news/2026-12-06-what-if-ai-belonged-to-all-of-us/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://publicai.ch/news/2026-12-06-what-if-ai-belonged-to-all-of-us/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://publicai.ch/de/news/2026-12-06-what-if-ai-belonged-to-all-of-us/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://publicai.ch/fr/news/2026-12-06-what-if-ai-belonged-to-all-of-us/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://publicai.ch/it/news/2026-12-06-what-if-ai-belonged-to-all-of-us/"/>
+    <xhtml:link rel="alternate" hreflang="rm" href="https://publicai.ch/rm/news/2026-12-06-what-if-ai-belonged-to-all-of-us/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://publicai.ch/news/2026-12-06-what-if-ai-belonged-to-all-of-us/"/>
+  </url>
+  <url>
+    <loc>https://publicai.ch/it/news/2026-12-06-what-if-ai-belonged-to-all-of-us/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://publicai.ch/news/2026-12-06-what-if-ai-belonged-to-all-of-us/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://publicai.ch/de/news/2026-12-06-what-if-ai-belonged-to-all-of-us/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://publicai.ch/fr/news/2026-12-06-what-if-ai-belonged-to-all-of-us/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://publicai.ch/it/news/2026-12-06-what-if-ai-belonged-to-all-of-us/"/>
+    <xhtml:link rel="alternate" hreflang="rm" href="https://publicai.ch/rm/news/2026-12-06-what-if-ai-belonged-to-all-of-us/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://publicai.ch/news/2026-12-06-what-if-ai-belonged-to-all-of-us/"/>
+  </url>
+  <url>
+    <loc>https://publicai.ch/rm/news/2026-12-06-what-if-ai-belonged-to-all-of-us/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://publicai.ch/news/2026-12-06-what-if-ai-belonged-to-all-of-us/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://publicai.ch/de/news/2026-12-06-what-if-ai-belonged-to-all-of-us/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://publicai.ch/fr/news/2026-12-06-what-if-ai-belonged-to-all-of-us/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://publicai.ch/it/news/2026-12-06-what-if-ai-belonged-to-all-of-us/"/>
+    <xhtml:link rel="alternate" hreflang="rm" href="https://publicai.ch/rm/news/2026-12-06-what-if-ai-belonged-to-all-of-us/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://publicai.ch/news/2026-12-06-what-if-ai-belonged-to-all-of-us/"/>
   </url>
 </urlset>
