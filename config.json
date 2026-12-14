@@ -95,11 +95,11 @@
     "cta": [
       {
         "label": {
-          "en": "Become a member",
-          "de": "Genossenschafter:in werden",
-          "fr": "Devenir membre",
-          "it": "Diventa socia o socio",
-          "rm": "Daventa commember"
+          "en": "Members Area",
+          "de": "Mitgliederbereich",
+          "fr": "Espace membres",
+          "it": "Area soci",
+          "rm": "Secziun da commembers"
         },
         "url": "https://members.publicai.ch/"
       },
@@ -282,7 +282,8 @@
       "newsletter-confirmation",
       "newsletter-validation",
       "progress",
-      "members"
+      "thankyou",
+      "paymentfailed"
     ],
     "redirects": [
       {

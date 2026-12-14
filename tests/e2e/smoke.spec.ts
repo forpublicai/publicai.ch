@@ -47,17 +47,46 @@ test.describe("smoke: key pages", () => {
     await page.goto("/");
     const ctas = page.locator(".site-header__actions a.site-header__cta");
     await expect(ctas).toHaveCount(2);
-    await expect(ctas.nth(0)).toContainText("Become a member");
+    await expect(ctas.nth(0)).toContainText("Members Area");
     await expect(ctas.nth(0)).toHaveAttribute("href", "https://members.publicai.ch/");
     await expect(ctas.nth(1)).toContainText("Demo Chat");
     await expect(ctas.nth(1)).toHaveAttribute("href", "https://ask.publicai.ch");
   });
 
-  test("header Become-a-member button is locale-aware on /de/", async ({ page }) => {
+  test("header Members Area button is locale-aware on /de/", async ({ page }) => {
     await page.goto("/de/");
     const cta = page.locator(".site-header__actions a.site-header__cta").first();
-    await expect(cta).toContainText("Genossenschafter:in werden");
+    await expect(cta).toContainText("Mitgliederbereich");
     await expect(cta).toHaveAttribute("href", "https://members.publicai.ch/");
+  });
+
+  test("hero 'Become a member' button leads to the RaiseNow payment page", async ({ page }) => {
+    await page.goto("/");
+    const heroCta = page.locator(".home-hero__actions a.pill--primary");
+    await expect(heroCta).toContainText("Become a member");
+    await heroCta.click();
+    await expect(page).toHaveURL(/\/members\/$/);
+    await expect(page.locator("#rnw-solution-embed-mwssr")).toBeAttached();
+  });
+
+  test("payment embed language follows the site locale", async ({ page }) => {
+    // Stub the CDN module so no network is needed; capture the URL passed to render().
+    await page.addInitScript(() => {
+      const w = window as unknown as { SolutionEmbed?: unknown; __rnwUrl?: string };
+      w.SolutionEmbed = {
+        render: (_selector: string, options: { url: string }) => {
+          w.__rnwUrl = options.url;
+        },
+      };
+    });
+    const rnwUrl = () => page.evaluate(() => (window as unknown as { __rnwUrl?: string }).__rnwUrl);
+    await page.goto("/de/members/");
+    await expect.poll(rnwUrl).toContain("lng=de");
+    await page.goto("/members/");
+    await expect.poll(rnwUrl).toContain("lng=en");
+    // The mwssr solution ships de/en only: fr/it/rm fall back to English.
+    await page.goto("/fr/members/");
+    await expect.poll(rnwUrl).toContain("lng=en");
   });
 
   test("author routes respect the release switch", async ({ page }) => {

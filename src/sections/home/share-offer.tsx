@@ -1,7 +1,7 @@
 // ShareOffer home section: price and benefits, with the CTA linking to the
-// live members area (https://members.publicai.ch/) where the share purchase
-// happens.
+// payment page (/members, RaiseNow embed) where the share purchase happens.
 import type { Locale } from "~/lib/config";
+import { localeHref } from "~/lib/locale";
 
 const KICKER: Record<Locale, string> = {
   de: "Mitbesitzen",
@@ -116,7 +116,7 @@ export default function ShareOffer({ locale }: { locale: Locale }) {
         <div className="home-offer__card card">
           <div className="home-offer__price">{PRICE[locale]}</div>
           <p className="home-offer__price-note">{PRICE_NOTE[locale]}</p>
-          <a className="pill pill--primary" href="https://members.publicai.ch/" target="_blank" rel="noopener noreferrer">
+          <a className="pill pill--primary" href={localeHref("/members", locale)}>
             {CTA[locale]} →
           </a>
         </div>

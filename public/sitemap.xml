@@ -91,6 +91,51 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://publicai.ch/contact/"/>
   </url>
   <url>
+    <loc>https://publicai.ch/members/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://publicai.ch/members/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://publicai.ch/de/members/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://publicai.ch/fr/members/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://publicai.ch/it/members/"/>
+    <xhtml:link rel="alternate" hreflang="rm" href="https://publicai.ch/rm/members/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://publicai.ch/members/"/>
+  </url>
+  <url>
+    <loc>https://publicai.ch/de/members/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://publicai.ch/members/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://publicai.ch/de/members/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://publicai.ch/fr/members/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://publicai.ch/it/members/"/>
+    <xhtml:link rel="alternate" hreflang="rm" href="https://publicai.ch/rm/members/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://publicai.ch/members/"/>
+  </url>
+  <url>
+    <loc>https://publicai.ch/fr/members/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://publicai.ch/members/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://publicai.ch/de/members/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://publicai.ch/fr/members/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://publicai.ch/it/members/"/>
+    <xhtml:link rel="alternate" hreflang="rm" href="https://publicai.ch/rm/members/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://publicai.ch/members/"/>
+  </url>
+  <url>
+    <loc>https://publicai.ch/it/members/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://publicai.ch/members/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://publicai.ch/de/members/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://publicai.ch/fr/members/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://publicai.ch/it/members/"/>
+    <xhtml:link rel="alternate" hreflang="rm" href="https://publicai.ch/rm/members/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://publicai.ch/members/"/>
+  </url>
+  <url>
+    <loc>https://publicai.ch/rm/members/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://publicai.ch/members/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://publicai.ch/de/members/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://publicai.ch/fr/members/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://publicai.ch/it/members/"/>
+    <xhtml:link rel="alternate" hreflang="rm" href="https://publicai.ch/rm/members/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://publicai.ch/members/"/>
+  </url>
+  <url>
     <loc>https://publicai.ch/mission/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://publicai.ch/mission/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://publicai.ch/de/mission/"/>
