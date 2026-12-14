@@ -34,11 +34,11 @@ test.describe("smoke: key pages", () => {
     await expect(page.locator(".mdx-body")).not.toBeEmpty();
   });
 
-  test("team page shows the founding team and the student chapter lead", async ({ page }) => {
+  test("team page shows the founding team and the development community", async ({ page }) => {
     await page.goto("/de/team/");
     const cards = page.locator(".mdx-body .team-card");
     expect(await cards.count()).toBe(10);
-    await expect(page.locator(".mdx-body h2", { hasText: "Student Chapter Leads" })).toBeVisible();
+    await expect(page.locator(".mdx-body h2", { hasText: "Development Community" })).toBeVisible();
     const leadCard = page.locator(".mdx-body .team-card", { hasText: "Joshua Vargas" });
     await expect(leadCard.locator(".team-card__role")).toHaveText("ETH Zürich");
   });
