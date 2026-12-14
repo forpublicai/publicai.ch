@@ -3,6 +3,7 @@ title: "Hacking Swiss bureaucracy using Apertus"
 description: "Arturo Sanchez built a map that guides newcomers through commune, canton and Confederation, powered by the Swiss open model Apertus."
 date: 2026-11-23
 category: "Community"
+heroImage: /assets/images/news/commune-journey-map.jpg
 author: juerg-stuker
 title_de: "Die Schweizer Bürokratie hacken – mit Apertus"
 description_de: "Arturo Sanchez hat eine Anwendung gebaut, die Menschen durch die Interaktion mit Gemeinde, Kanton und Bund führt – mit dem offenen Schweizer Modell Apertus."
@@ -19,8 +20,8 @@ description_rm: "Arturo Sanchez ha construì in'applicaziun che guida las persun
 <Lead>Wer in die Schweiz zieht, trifft auf drei Ebenen: Gemeinde, Kanton und Bund. Arturo Sanchez hat an einem Hackathon ein Werkzeug gebaut, das daraus eine übersichtliche Karte macht – mit dem offenen Schweizer Sprachmodell Apertus.</Lead>
 
 <FigureRow figures={[
-  { src: "/assets/images/news/commune-journey-map.jpg", alt: "Reisekarte für «Ich wohne in Nyon und möchte am Wochenende ein Café eröffnen»: ein erster Schritt bei der Gemeinde, daneben die Rückfrage, ob man Schweizer oder EU/EFTA-Staatsangehöriger ist, mit Begründung", caption: "Statt einer Textwand: eine Karte und eine Rückfrage." },
-  { src: "/assets/images/news/commune-alternative-path.jpg", alt: "Vergleich von zwei Wegen nach einer geänderten Angabe: Ein Schritt würde sich ändern, zwei bleiben gleich; man kann den neuen Weg übernehmen oder beim eigenen bleiben", caption: "Eine Angabe ändern und sehen, wie sich der Weg verzweigt." },
+  { src: "/assets/images/news/commune-journey-map.jpg", alt: "Reisekarte für «Ich wohne in Nyon und möchte am Wochenende ein Café eröffnen»: ein erster Schritt bei der Gemeinde, daneben die Rückfrage nach der Staatsangehörigkeit (Schweiz oder EU/EFTA), mit Begründung", caption: "Statt einer Textwand: eine Karte und eine Rückfrage." },
+  { src: "/assets/images/news/commune-alternative-path.jpg", alt: "Vergleich von zwei Wegen nach einer geänderten Angabe: Ein Schritt würde sich ändern, zwei bleiben gleich; du kannst den neuen Weg übernehmen oder beim eigenen bleiben", caption: "Eine Angabe ändern und sehen, wie sich der Weg verzweigt." },
   { src: "/assets/images/news/commune-preparation-document.jpg", alt: "Druckvorschau des Vorbereitungsdokuments mit den vorgeschlagenen Schritten für eine Renovation in La Cure und dem Hinweis, dass keine Gemeinde sie geprüft hat", caption: "Der Plan als PDF für den Gang zur Gemeinde." },
 ]} />
 
@@ -28,7 +29,7 @@ description_rm: "Arturo Sanchez ha construì in'applicaziun che guida las persun
 
 Arturo ist Physiker und Software-Ingenieur. Er stammt aus Venezuela, hat viele Jahre am CERN gearbeitet und war dort an der Entdeckung des Higgs-Bosons beteiligt. Heute leitet er die IT eines EPFL-Spin-offs. Wie viele, die in die Schweiz kommen, kennt er die Frage: Was muss ich wo erledigen?
 
-Statt einer langen Textantwort zeichnet sein Werkzeug einen Weg in Schritten. Man beschreibt die eigene Situation – etwa «Ich wohne in Nyon, habe eine Stelle und möchte nebenbei ein Café eröffnen» – und erhält eine Karte der nötigen Schritte.
+Statt einer langen Textantwort zeichnet sein Werkzeug einen Weg in Schritten. Du beschreibst die eigene Situation – etwa «Ich wohne in Nyon, habe eine Stelle und möchte nebenbei ein Café eröffnen» – und erhält eine Karte der nötigen Schritte.
 
 ## So funktioniert es
 
@@ -36,7 +37,7 @@ Statt einer langen Textantwort zeichnet sein Werkzeug einen Weg in Schritten. Ma
 - **Verzweigungen:** Ändert sich ein wichtiges Detail, etwa der Kanton oder die Bewilligungsart, verzweigt sich die Karte.
 - **Quellen statt Erfindungen:** Antworten stützen sich auf einen Katalog von rund 14 offiziellen Quellen, etwa ch.ch und kantonale Seiten. Findet das Werkzeug keine Referenz, sagt es das, statt etwas zu erfinden.
 - **Mehrsprachig:** Getestet auf Deutsch und Französisch.
-- **Zum Mitnehmen:** Der Plan lässt sich als Markdown oder PDF exportieren und auf die Gemeinde mitnehmen. Dort hilft am Ende immer noch ein Mensch weiter – aber mit einer viel besseren Ausgangslage.
+- **Zum Mitnehmen:** Der Plan lässt sich als Markdown oder PDF exportieren und auf die Gemeinde mitnehmen. Dort hilft am Ende immer noch eine Person weiter – aber mit einer viel besseren Ausgangslage.
 
 Technisch nutzt das Werkzeug [Apertus](/apertus) mit 70 Milliarden Parametern, inklusive Tool Calling. Das Frontend ist eine statische Webseite, das kleine Backend läuft in einem GitHub Codespace.
 

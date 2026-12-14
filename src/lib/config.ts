@@ -58,7 +58,10 @@ export const ConfigSchema = z.object({
   menus: z.object({
     main: z.array(MenuItem),
     utility: z.array(MenuItem),
-    cta: MenuItem.optional(),
+    // Header pill buttons on the right (max 2): the first renders as the
+    // primary pill, any second as an outline pill. Shown on desktop only;
+    // on mobile they fold into the menu panel.
+    cta: z.array(MenuItem).max(2).optional(),
   }),
   footer: z.object({
     tagline: LocalizedString.optional(),

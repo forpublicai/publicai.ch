@@ -49,6 +49,7 @@ This is why partial translations are safe to merge: each language lights up as s
 - English should be present on every page. It is the root locale and the first fallback for every other language.
 - One marker per language, markers on their own lines. A duplicated or misspelled marker is a build error naming the file and line.
 - Translate component text as content. An `<Accordion>` exists only in the sections you write it in.
+- German (and every language) must follow the binding gendering style law — see [the language and gendering style reference](../reference/style-gendering.md): colon forms (`Referent:innen`), `eine Person` rather than `ein Mensch`, and for named individuals the form matching their gender identity — never a masculine/feminine default for nonbinary people (example: Audrey Tang).
 - Translated `title_<locale>` / `description_<locale>` fields are optional per language; without them the English, then German, then base value is used.
 
 ## Verify

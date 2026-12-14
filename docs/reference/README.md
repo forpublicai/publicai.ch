@@ -15,3 +15,4 @@ Each reference entry should:
 - [MDX component reference](components.md): the twelve MDX-callable components with their props and usage examples.
 - [URL scheme reference](url-scheme.md): every URL shape, slug rules, the fallback chain, hreflang truthfulness and generated addresses.
 - [Build gates reference](build-gates.md): the full gate chain from lint to accessibility, the post-build checks and the report files.
+- [Language and gendering style reference](style-gendering.md): the binding rule for gender-inclusive wording in all languages (German Gender-Doppelpunkt house style, nonbinary-safe forms for named individuals), with references.
