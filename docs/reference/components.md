@@ -137,7 +137,7 @@ Image with figure semantics: a `<figure>` element, an optional caption, lazy loa
 | `caption` | string | no       | Rendered as `<figcaption>`                                |
 
 ```mdx
-<Figure src="/assets/images/swiss-map.webp" alt="Karte der Schweiz" caption="Der Dialog in allen Kantonen" />
+<Figure src="/assets/images/swiss-map.jpg" alt="Karte der Schweiz" caption="Der Dialog in allen Kantonen" />
 ```
 
 ## FigureRow
@@ -245,7 +245,7 @@ with site-absolute paths.
 
 ```mdx
 <PosterGrid downloadLabel="PDF herunterladen" posters={[
-  { language: "Deutsch", image: "/assets/ai-dialog/poster-de-preview.jpg", pdf: "/assets/ai-dialog/SNAD_German%20Version.pdf", alt: "Plakat zum nationalen KI-Dialog auf Deutsch" },
+  { language: "Deutsch", image: "/assets/ai-dialog/poster-de-preview.jpg", pdf: "/assets/ai-dialog/SNAD.pdf", alt: "Plakat zum nationalen KI-Dialog auf Deutsch" },
 ]} />
 ```
 
