@@ -16,6 +16,8 @@ const SAMPLED: string[] = [
   "/de/news/2026-08-28-cooperative-founding/",
   "/mission/",
   "/de/mission/",
+  "/members/",
+  "/de/members/",
   "/de/team/",
   "/authors/",
   "/de/authors/",

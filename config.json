@@ -2,10 +2,10 @@
   "site": {
     "name": {
       "en": "Public AI Switzerland",
-      "de": "Public AI Schweiz",
-      "fr": "Public AI Suisse",
-      "it": "Public AI Svizzera",
-      "rm": "Public AI Svizra"
+      "de": "Public AI Switzerland",
+      "fr": "Public AI Switzerland",
+      "it": "Public AI Switzerland",
+      "rm": "Public AI Switzerland"
     },
     "canonicalBase": "https://publicai.ch",
     "defaultLocale": "en",

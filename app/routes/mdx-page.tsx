@@ -16,6 +16,7 @@ import { chromeStrings, LANGUAGE_NAMES } from "~/lib/chrome-strings";
 import { pageMetaTags } from "~/lib/seo";
 import { titleFor } from "~/lib/mdx-page-model";
 import { getConfig } from "~/lib/get-config";
+import { MdxPageModulesContext } from "~/lib/mdx-page-modules-context";
 
 type ManifestPage = (typeof contentManifest.pages)[number];
 type MdxPageModule = {
@@ -98,7 +99,9 @@ function MdxPageInner({ info }: { info: NonNullable<ReturnType<typeof routeInfoF
       <h1 className="page-heading">{titleFor(page.frontmatter, resolved)}</h1>
       {isFallback ? <FallbackNotice requested={requested} resolved={resolved} /> : null}
       <div className="mdx-body">
-        {Section ? <Section /> : <p className="text-muted-foreground">…</p>}
+        <MdxPageModulesContext.Provider value={mdxPageModules}>
+          {Section ? <Section /> : <p className="text-muted-foreground">…</p>}
+        </MdxPageModulesContext.Provider>
       </div>
     </div>
   );

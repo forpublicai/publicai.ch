@@ -27,6 +27,7 @@ import {
   ProgressTimeline,
 } from "~/components/mdx/progress";
 import { StatGrid } from "~/components/mdx/stat-grid";
+import { StatutesGate } from "~/components/mdx/statutes-gate";
 import { TeamGrid } from "~/components/mdx/team-grid";
 
 export type { AccordionItemProps };
@@ -53,5 +54,6 @@ export {
   ProgressTable,
   ProgressTimeline,
   StatGrid,
+  StatutesGate,
   TeamGrid,
 };

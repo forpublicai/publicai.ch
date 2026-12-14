@@ -249,6 +249,24 @@ with site-absolute paths.
 ]} />
 ```
 
+## RaiseNowEmbed
+
+Renders the RaiseNow share-purchase embed (`https://pay.raisenow.io/mwssr`), loading `@raisenow/solution-embed` from jsDelivr once per page load and matching the `lng` query parameter to the active site locale (`de` for German, `en` fallback for other locales). Takes no props.
+
+```mdx
+<RaiseNowEmbed />
+```
+
+## StatutesGate
+
+Displays the cooperative's statutes (sourced live from `content/legal/statutes.mdx`) inside a keyboard-scrollable window with a link to the full statutes page and an explicit agreement checkbox. Its children (such as `<RaiseNowEmbed />`) only mount once the visitor ticks the agreement checkbox. Takes no props beyond `children`.
+
+```mdx
+<StatutesGate>
+  <RaiseNowEmbed />
+</StatutesGate>
+```
+
 ## Progress components
 
 The `Progress*` components render the progress dashboard at `/progress` (`content/cooperative/progress.mdx`). They, their CSS and their data (`progress/data/progress.json`) come from the shared [forpublicai/progress](https://github.com/forpublicai/progress) repo, vendored as a git subtree at `progress/`; `src/components/mdx/progress.tsx` re-exports them. Don't edit files under `progress/` here: change them in that repo, then run `git subtree pull --prefix=progress https://github.com/forpublicai/progress main --squash`. All labels are props, so each locale section supplies its own wording.

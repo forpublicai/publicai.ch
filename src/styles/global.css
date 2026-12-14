@@ -1188,6 +1188,139 @@
     width: 100%;
     margin: 2rem auto 0;
   }
+
+  /* Statutes agreement gate on the Become a Member payment page: embeds the
+   * existing statutes MDX inside a keyboard-scrollable container with an
+   * explicit consent checkbox gating the RaiseNow embed. */
+  .statutes-gate-wrapper {
+    margin: 1.75rem 0 2rem;
+  }
+  .statutes-gate {
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--card);
+    overflow: hidden;
+  }
+  .statutes-gate__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem 1rem;
+    flex-wrap: wrap;
+    padding: 0.875rem 1.25rem;
+    background: var(--muted);
+    border-bottom: 1px solid var(--border);
+  }
+  .statutes-gate__title {
+    font-size: 0.9375rem;
+    font-weight: 600;
+    color: var(--foreground);
+  }
+  .statutes-gate__open {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--foreground);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-color: color-mix(in srgb, currentColor 45%, transparent);
+  }
+  .statutes-gate__scroll {
+    max-height: 24rem;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: 1.25rem 1.5rem;
+    font-size: 0.9375rem;
+    line-height: 1.65;
+    color: var(--foreground);
+    background: var(--card);
+  }
+  .statutes-gate__scroll:focus-visible {
+    outline: 2px solid var(--primary-text);
+    outline-offset: -2px;
+  }
+  .statutes-gate__scroll > *:first-child {
+    margin-top: 0;
+  }
+  .statutes-gate__scroll h2 {
+    font-size: 1.1875rem;
+    margin: 1.75rem 0 0.625rem;
+    padding-top: 0;
+    border-top: none;
+  }
+  .statutes-gate__scroll h3 {
+    font-size: 1rem;
+    margin: 1.25rem 0 0.5rem;
+  }
+  .statutes-gate__scroll p {
+    max-width: none;
+    margin-top: 0.75rem;
+  }
+  .statutes-gate__scroll p:first-child {
+    margin-top: 0;
+  }
+  .statutes-gate__scroll ul,
+  .statutes-gate__scroll ol {
+    max-width: none;
+    margin-top: 0.625rem;
+  }
+  .statutes-gate__scroll .mdx-table-scroll {
+    margin-top: 1rem;
+  }
+  .statutes-gate__scroll th,
+  .statutes-gate__scroll td {
+    padding: 0.625rem 0.875rem;
+    font-size: 0.875rem;
+  }
+  .statutes-gate__original {
+    margin-top: 1.75rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--border);
+  }
+  .statutes-gate__scroll .statutes-gate__original-heading {
+    margin: 0 0 0.75rem;
+    font-size: 0.8125rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    color: var(--muted-foreground);
+  }
+  .statutes-gate__consent {
+    padding: 1rem 1.25rem;
+    background: var(--muted);
+    border-top: 1px solid var(--border);
+  }
+  .statutes-gate__checkbox-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+  .statutes-gate__input {
+    flex: 0 0 auto;
+    width: 1.125rem;
+    height: 1.125rem;
+    margin-top: 0.2rem;
+    accent-color: var(--primary-text);
+    cursor: pointer;
+  }
+  .statutes-gate__label {
+    font-size: 0.9375rem;
+    font-weight: 500;
+    line-height: 1.5;
+    color: var(--foreground);
+    cursor: pointer;
+  }
+  .statutes-gate__consent .statutes-gate__hint {
+    margin: 0.5rem 0 0 1.875rem;
+    font-size: 0.875rem;
+    color: var(--muted-foreground);
+    max-width: none;
+  }
+  .statutes-gate__payment {
+    margin-top: 2rem;
+  }
+  .statutes-gate__payment > .raisenow-embed {
+    margin-top: 0;
+  }
   .embed iframe {
     display: block;
     width: 100%;
@@ -1758,13 +1891,25 @@
     padding: 1.75rem;
     display: flex;
     flex-direction: column;
-    align-items: flex-start;
-    gap: 0.75rem;
+    align-items: stretch;
+    gap: 0.5rem;
+  }
+  .home-offer__card-label {
+    margin: 0;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted-foreground);
   }
   .home-offer__price {
-    font-size: 2rem;
-    font-weight: 600;
+    font-size: 2.25rem;
+    font-weight: 700;
+    line-height: 1.15;
     color: var(--foreground);
+  }
+  .home-offer__price--secondary {
+    font-size: 1.75rem;
   }
   .home-offer__price-note {
     margin: 0;
@@ -1773,6 +1918,15 @@
   }
   .home-offer__price-note--muted {
     color: var(--muted-foreground);
+  }
+  .home-offer__divider {
+    border: none;
+    border-top: 1px solid var(--border);
+    margin: 0.75rem 0;
+  }
+  .home-offer__card .pill--primary {
+    margin-top: 0.75rem;
+    align-self: flex-start;
   }
   .home-why__lead {
     margin-top: 0.875rem;

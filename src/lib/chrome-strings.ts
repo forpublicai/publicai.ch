@@ -107,6 +107,52 @@ export const chromeStrings = {
     },
   },
 
+  // Statutes agreement gate on the Become a Member payment page.
+  statutesGate: {
+    title: {
+      en: "Statutes of Public AI Switzerland",
+      de: "Statuten der Genossenschaft Public AI Switzerland",
+      fr: "Statuts de Public AI Switzerland",
+      it: "Statuto di Public AI Switzerland",
+      rm: "Statuts da Public AI Switzerland",
+    },
+    openFullPage: {
+      en: "Open full page",
+      de: "Vollständige Seite öffnen",
+      fr: "Ouvrir la page complète",
+      it: "Apri pagina completa",
+      rm: "Avrir la pagina cumpletta",
+    },
+    scrollRegionLabel: {
+      en: "Statutes of Public AI Switzerland",
+      de: "Statuten der Genossenschaft Public AI Switzerland",
+      fr: "Statuts de Public AI Switzerland",
+      it: "Statuto di Public AI Switzerland",
+      rm: "Statuts da Public AI Switzerland",
+    },
+    bindingGermanHeading: {
+      en: "Legally binding German original",
+      de: "Rechtsverbindliche deutsche Fassung",
+      fr: "Version originale allemande faisant foi",
+      it: "Versione originale tedesca giuridicamente vincolante",
+      rm: "Versiun originala tudestga giuridicamain lianta",
+    },
+    checkboxLabel: {
+      en: "I have read and agree to the statutes of Public AI Switzerland.",
+      de: "Ich habe die Statuten von Public AI Switzerland gelesen und stimme ihnen zu.",
+      fr: "J’ai lu et j’accepte les statuts de Public AI Switzerland.",
+      it: "Ho letto e accetto lo statuto di Public AI Switzerland.",
+      rm: "Jau hai legì ed accept ils statuts da Public AI Switzerland.",
+    },
+    hint: {
+      en: "Tick the box above to load the payment form.",
+      de: "Setze das Häkchen oben, um das Zahlungsformular zu laden.",
+      fr: "Cochez la case ci-dessus pour charger le formulaire de paiement.",
+      it: "Seleziona la casella qui sopra per caricare il modulo di pagamento.",
+      rm: "Tscherna la chaschetta survart per chargiar il formular da pajament.",
+    },
+  },
+
   news: {
     availableIn: {
       en: "Available in {language}",

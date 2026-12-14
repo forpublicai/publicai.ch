@@ -46,6 +46,7 @@ export function RaiseNowEmbed() {
 
   useEffect(() => {
     const render = (): void => {
+      if (containerRef.current) containerRef.current.innerHTML = "";
       window.SolutionEmbed?.render(`#${CONTAINER_ID}`, { url: solutionUrl, info: false });
     };
     if (window.SolutionEmbed) {
