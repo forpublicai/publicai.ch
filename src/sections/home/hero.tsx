@@ -4,7 +4,6 @@
 // its import + JSX line in HomePage removes the section.
 import type { ReactNode } from "react";
 import type { Locale } from "~/lib/config";
-import { localeHref } from "~/lib/locale";
 import HeroVoices from "~/sections/home/hero-voices";
 
 export const KICKER: Record<Locale, string> = {
@@ -155,8 +154,8 @@ export default function Hero({ locale }: { locale: Locale }) {
         <p className="home-hero__lead">
           <strong>{LEAD_CLOSING[locale]}</strong>
         </p>
-        <div className="home-hero__actions hidden">
-          <a className="pill pill--primary" href={localeHref("/members", locale)}>
+        <div className="home-hero__actions">
+          <a className="pill pill--primary" href="https://members.publicai.ch/" target="_blank" rel="noopener noreferrer">
             {CTA_MEMBER[locale]} →
           </a>
           <a className="pill pill--outline" href="https://dialogue.publicai.ch" target="_blank" rel="noopener noreferrer">

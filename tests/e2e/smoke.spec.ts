@@ -43,11 +43,21 @@ test.describe("smoke: key pages", () => {
     await expect(leadCard.locator(".team-card__role")).toHaveText("ETH Zürich");
   });
 
-  test("header Demo Chat button links out to ask.publicai.ch", async ({ page }) => {
+  test("header buttons link to the members area and the demo chat", async ({ page }) => {
     await page.goto("/");
+    const ctas = page.locator(".site-header__actions a.site-header__cta");
+    await expect(ctas).toHaveCount(2);
+    await expect(ctas.nth(0)).toContainText("Become a member");
+    await expect(ctas.nth(0)).toHaveAttribute("href", "https://members.publicai.ch/");
+    await expect(ctas.nth(1)).toContainText("Demo Chat");
+    await expect(ctas.nth(1)).toHaveAttribute("href", "https://ask.publicai.ch");
+  });
+
+  test("header Become-a-member button is locale-aware on /de/", async ({ page }) => {
+    await page.goto("/de/");
     const cta = page.locator(".site-header__actions a.site-header__cta").first();
-    await expect(cta).toContainText("Demo Chat");
-    await expect(cta).toHaveAttribute("href", "https://ask.publicai.ch");
+    await expect(cta).toContainText("Genossenschafter:in werden");
+    await expect(cta).toHaveAttribute("href", "https://members.publicai.ch/");
   });
 
   test("author routes respect the release switch", async ({ page }) => {
