@@ -24,9 +24,7 @@ export function collectConfigInternalRefs(config: Config): InternalRef[] {
   const refs: InternalRef[] = [];
   walkMenu(config.menus.main, "menus.main", refs, []);
   walkMenu(config.menus.utility, "menus.utility", refs, []);
-  if (config.menus.cta) {
-    walkMenu([config.menus.cta], "menus.cta", refs, []);
-  }
+  walkMenu(config.menus.cta, "menus.cta", refs, []);
   config.footer?.columns?.forEach((col, i) => {
     walkMenu(col.items, `footer.columns[${i}].items`, refs, []);
   });
@@ -37,7 +35,7 @@ export function collectConfigExternalLinks(config: Config): ExternalLink[] {
   const externals: ExternalLink[] = [];
   walkMenu(config.menus.main, "menus.main", [], externals);
   walkMenu(config.menus.utility, "menus.utility", [], externals);
-  if (config.menus.cta) walkMenu([config.menus.cta], "menus.cta", [], externals);
+  walkMenu(config.menus.cta, "menus.cta", [], externals);
   config.footer?.columns?.forEach((col, i) => {
     walkMenu(col.items, `footer.columns[${i}].items`, [], externals);
   });

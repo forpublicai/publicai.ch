@@ -1,6 +1,7 @@
-// ShareOffer home section: price and benefits with a disabled availability
-// placeholder until the share purchase flow is ready.
+// ShareOffer home section: price and benefits, with the CTA linking to the
+// payment page (/members, RaiseNow embed) where the share purchase happens.
 import type { Locale } from "~/lib/config";
+import { localeHref } from "~/lib/locale";
 
 const KICKER: Record<Locale, string> = {
   de: "Mitbesitzen",
@@ -45,19 +46,11 @@ const PRICE_NOTE: Record<Locale, string> = {
 };
 
 const CTA: Record<Locale, string> = {
-  de: "Bald verfügbar",
-  en: "Available soon",
-  fr: "Bientôt disponible",
-  it: "Disponibile a breve",
-  rm: "Prest disponibel",
-};
-
-const TWINT_NOTE: Record<Locale, string> = {
-  de: "Die Zeichnung wird hier freigeschaltet, sobald sie bereit ist.",
-  en: "Share sign-up will be available here when it is ready.",
-  fr: "La souscription sera disponible ici lorsqu'elle sera prête.",
-  it: "La sottoscrizione sarà disponibile qui quando sarà pronta.",
-  rm: "La suttascripziun è disponibla qua cura ch'ella è pronta.",
+  de: "Jetzt zeichnen",
+  en: "Buy now",
+  fr: "Souscrire maintenant",
+  it: "Sottoscrivi ora",
+  rm: "Suttascriver uss",
 };
 
 const BENEFITS_FULL: Record<Locale, { strong?: string; strongAfter?: string; body: string }[]> = {
@@ -91,7 +84,7 @@ const BENEFITS_FULL: Record<Locale, { strong?: string; strongAfter?: string; bod
 export default function ShareOffer({ locale }: { locale: Locale }) {
   return (
     <section className="home-section">
-      <div className="home-offer hidden">
+      <div className="home-offer">
         <div className="home-offer__copy">
           <p className="block-heading">{KICKER[locale]}</p>
           <h2 className="home-section-heading">{HEADING[locale]}</h2>
@@ -123,8 +116,9 @@ export default function ShareOffer({ locale }: { locale: Locale }) {
         <div className="home-offer__card card">
           <div className="home-offer__price">{PRICE[locale]}</div>
           <p className="home-offer__price-note">{PRICE_NOTE[locale]}</p>
-          <span className="pill pill--primary" aria-disabled="true">{CTA[locale]}</span>
-          <p className="home-offer__twint">{TWINT_NOTE[locale]}</p>
+          <a className="pill pill--primary" href={localeHref("/members", locale)}>
+            {CTA[locale]} →
+          </a>
         </div>
       </div>
     </section>

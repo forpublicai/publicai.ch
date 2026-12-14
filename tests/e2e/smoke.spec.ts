@@ -34,10 +34,59 @@ test.describe("smoke: key pages", () => {
     await expect(page.locator(".mdx-body")).not.toBeEmpty();
   });
 
-  test("team page shows the nine founding-team members", async ({ page }) => {
+  test("team page shows the founding team and the development community", async ({ page }) => {
     await page.goto("/de/team/");
     const cards = page.locator(".mdx-body .team-card");
-    expect(await cards.count()).toBe(9);
+    expect(await cards.count()).toBe(10);
+    await expect(page.locator(".mdx-body h2", { hasText: "Development Community" })).toBeVisible();
+    const leadCard = page.locator(".mdx-body .team-card", { hasText: "Joshua Vargas" });
+    await expect(leadCard.locator(".team-card__role")).toHaveText("ETH Zürich");
+  });
+
+  test("header buttons link to the members area and the demo chat", async ({ page }) => {
+    await page.goto("/");
+    const ctas = page.locator(".site-header__actions a.site-header__cta");
+    await expect(ctas).toHaveCount(2);
+    await expect(ctas.nth(0)).toContainText("Members Area");
+    await expect(ctas.nth(0)).toHaveAttribute("href", "https://members.publicai.ch/");
+    await expect(ctas.nth(1)).toContainText("Demo Chat");
+    await expect(ctas.nth(1)).toHaveAttribute("href", "https://ask.publicai.ch");
+  });
+
+  test("header Members Area button is locale-aware on /de/", async ({ page }) => {
+    await page.goto("/de/");
+    const cta = page.locator(".site-header__actions a.site-header__cta").first();
+    await expect(cta).toContainText("Mitgliederbereich");
+    await expect(cta).toHaveAttribute("href", "https://members.publicai.ch/");
+  });
+
+  test("hero 'Become a member' button leads to the RaiseNow payment page", async ({ page }) => {
+    await page.goto("/");
+    const heroCta = page.locator(".home-hero__actions a.pill--primary");
+    await expect(heroCta).toContainText("Become a member");
+    await heroCta.click();
+    await expect(page).toHaveURL(/\/members\/$/);
+    await expect(page.locator("#rnw-solution-embed-mwssr")).toBeAttached();
+  });
+
+  test("payment embed language follows the site locale", async ({ page }) => {
+    // Stub the CDN module so no network is needed; capture the URL passed to render().
+    await page.addInitScript(() => {
+      const w = window as unknown as { SolutionEmbed?: unknown; __rnwUrl?: string };
+      w.SolutionEmbed = {
+        render: (_selector: string, options: { url: string }) => {
+          w.__rnwUrl = options.url;
+        },
+      };
+    });
+    const rnwUrl = () => page.evaluate(() => (window as unknown as { __rnwUrl?: string }).__rnwUrl);
+    await page.goto("/de/members/");
+    await expect.poll(rnwUrl).toContain("lng=de");
+    await page.goto("/members/");
+    await expect.poll(rnwUrl).toContain("lng=en");
+    // The mwssr solution ships de/en only: fr/it/rm fall back to English.
+    await page.goto("/fr/members/");
+    await expect.poll(rnwUrl).toContain("lng=en");
   });
 
   test("author routes respect the release switch", async ({ page }) => {
@@ -64,6 +113,18 @@ test.describe("smoke: key pages", () => {
   test("404 catch-all renders the localized 404 chrome", async ({ page }) => {
     await page.goto("/does-not-exist/");
     await expect(page.locator("h1")).toContainText(/Page not found|Seite nicht gefunden/);
+  });
+
+  test("404 is localized by URL prefix", async ({ page }) => {
+    await page.goto("/de/does-not-exist/");
+    await expect(page.locator("h1")).toContainText("Seite nicht gefunden");
+  });
+
+  test("static error stubs render the generic error page", async ({ page }) => {
+    await page.goto("/500.html");
+    await expect(page.locator("h1")).toContainText("Something went wrong");
+    await page.goto("/503.html");
+    await expect(page.locator("h1")).toContainText("Something went wrong");
   });
 });
 

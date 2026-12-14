@@ -193,11 +193,12 @@ ${urls.map(urlXml).join("\n")}
     // Reachability crawl: every prerendered page must be
     // reachable from the locale homes via rendered links, unless listed in
     // config.pages.excluded. The crawl runs over the OUTPUT (build/client).
-    const allPages = prerenderedPagePaths(clientDir).filter((p) => p !== "/404.html");
+    const allPages = prerenderedPagePaths(clientDir).filter((p) => !/^\/\d{3}\.html$/.test(p));
     const homes = LOCALES.map((l) => (l === "en" ? "/" : `/${l}/`));
     const { reachable } = crawlReachability(clientDir, homes);
-    // Excluded slugs may be unreachable in EVERY locale variant.
-    const excluded = new Set<string>(["/404.html"]);
+    // Excluded slugs may be unreachable in EVERY locale variant. Static error
+    // stubs (404.html, 500.html, 503.html) are never reachable by design.
+    const excluded = new Set<string>(["/404.html", "/500.html", "/503.html"]);
     for (const slug of config.pages?.excluded ?? []) {
       excluded.add(`/${slug}/`);
       for (const l of LOCALES.filter((x) => x !== "en")) excluded.add(`/${l}/${slug}/`);
@@ -219,15 +220,19 @@ ${urls.map(urlXml).join("\n")}
       );
     }
 
-    // Root 404.html : static hosts need a 404 document. We emit
-    // a STANDALONE copy of the SPA fallback (client router renders the
-    // localized 404 from __spa-fallback.html), plus a robots noindex meta
-    // injection so crawl-bots never index the fallback URL.
+    // Root error stubs (404.html, 500.html, 503.html): static hosts need a
+    // 404 document, and may serve 500/503 stubs on server errors. We emit a
+    // STANDALONE copy of the SPA fallback per code (the client router renders
+    // the localized error page from __spa-fallback.html — the catch-all maps
+    // 500/503.html to the generic error copy), plus a robots noindex meta
+    // injection so crawl-bots never index the fallback URLs.
     const spaFallback = readFileSync(resolve(clientDir, "__spa-fallback.html"), "utf8");
-    const root404 = spaFallback.includes("<meta name=\"robots\"")
+    const errorStub = spaFallback.includes("<meta name=\"robots\"")
       ? spaFallback
       : spaFallback.replace("</title>", "</title>\n    <meta name=\"robots\" content=\"noindex\" />");
-    writeFileSync(resolve(clientDir, "404.html"), root404);
+    for (const code of ["404", "500", "503"]) {
+      writeFileSync(resolve(clientDir, `${code}.html`), errorStub);
+    }
 
     // Redirects : static hosts cannot do server
     // rewrites, so config.pages.redirects emit as meta-refresh HTML stubs

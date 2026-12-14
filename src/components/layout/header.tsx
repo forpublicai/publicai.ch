@@ -20,7 +20,8 @@ const LOGO_BY_LOCALE: Record<Locale, string> = {
 
 export function Header() {
   const config = getConfig();
-  const { main, utility, cta } = config.menus;
+  const { main, utility } = config.menus;
+  const ctas = config.menus.cta ?? [];
   const navigate = useNavigate();
   const location = useLocation();
   const currentLocale = localeFromPath(location.pathname);
@@ -83,11 +84,16 @@ export function Header() {
             </ul>
           </nav>
           <div className="site-header__actions">
-            {cta ? (
-              <a href={menuItemTarget(cta, currentLocale)} className="pill pill--primary site-header__cta">
-                {localizedLabel(cta.label, currentLocale)}
+            {ctas.map((item, i) => (
+              <a
+                key={`cta-${item.label.en}`}
+                href={menuItemTarget(item, currentLocale)}
+                className={`pill ${i === 0 ? "pill--primary" : "pill--outline"} site-header__cta`}
+                {...(item.url?.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+              >
+                {localizedLabel(item.label, currentLocale)}
               </a>
-            ) : null}
+            ))}
             <button
               type="button"
               className="site-header__toggle"
@@ -113,13 +119,17 @@ export function Header() {
             {utility.map((item) =>
               renderUtility(item, currentLocale, { onNavigate: go, openMenus, toggleMenu, context: "m", mobile: true }),
             )}
-            {cta ? (
-              <li key="cta" className="site-header__mobile-cta">
-                <a href={menuItemTarget(cta, currentLocale)} className="pill pill--primary">
-                  {localizedLabel(cta.label, currentLocale)}
+            {ctas.map((item, i) => (
+              <li key={`cta-${item.label.en}`} className="site-header__mobile-cta">
+                <a
+                  href={menuItemTarget(item, currentLocale)}
+                  className={`pill ${i === 0 ? "pill--primary" : "pill--outline"}`}
+                  {...(item.url?.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                >
+                  {localizedLabel(item.label, currentLocale)}
                 </a>
               </li>
-            ) : null}
+            ))}
           </ul>
         </nav>
       ) : null}
