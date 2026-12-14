@@ -866,7 +866,6 @@
   }
   .team-card .team-card__role {
     margin: 0.125rem 0 0;
-    font-size: 0.875rem;
     color: var(--muted-foreground);
   }
   .team-card .team-card__link {
@@ -1182,6 +1181,12 @@
   /* Embed (sandboxed iframe). */
   .embed {
     margin: 2rem 0;
+  }
+  /* RaiseNow solution embed: full content-area width (user decision), the
+   * widget itself decides its inner layout. */
+  .raisenow-embed {
+    width: 100%;
+    margin: 2rem auto 0;
   }
   .embed iframe {
     display: block;
@@ -1615,6 +1620,35 @@
   .home-hero__voice:nth-child(2) {
     border-color: var(--primary);
   }
+  /* Floaty chat bubbles (user request): slow idle drift via keyframes plus
+   * cursor parallax — the client wrapper sets --mx/--my (-1..1) on
+   * .home-hero__voices, and each bubble shifts by its own --depth.
+   * `translate`/`scale` are individual properties, so they compose with
+   * the keyframed `transform` instead of clobbering it. Gated to
+   * no-preference; the global reduced-motion block also neutralizes it. */
+  @media (prefers-reduced-motion: no-preference) {
+    .home-hero__voice {
+      --depth: 8px;
+      translate: calc(var(--mx, 0) * var(--depth)) calc(var(--my, 0) * var(--depth) * 0.6);
+      transition:
+        translate 0.3s ease-out,
+        scale 0.3s ease-out,
+        box-shadow 0.3s ease-out;
+      animation: home-hero-voice-float 7s ease-in-out infinite alternate;
+    }
+    .home-hero__voice:nth-child(1) { --depth: 14px; animation-delay: -1.5s; }
+    .home-hero__voice:nth-child(2) { --depth: 22px; animation-delay: -3.5s; }
+    .home-hero__voice:nth-child(3) { --depth: 10px; animation-delay: -5s; }
+    .home-hero__voice:nth-child(4) { --depth: 18px; animation-delay: -2.5s; }
+    .home-hero__voice:hover {
+      scale: 1.045;
+      box-shadow: 0 14px 30px -12px rgb(0 0 0 / 0.35);
+    }
+    @keyframes home-hero-voice-float {
+      from { transform: translateY(-4px) rotate(-0.4deg); }
+      to { transform: translateY(5px) rotate(0.5deg); }
+    }
+  }
   .home-section {
     max-width: 72rem;
     margin-left: auto;
@@ -1738,11 +1772,6 @@
     line-height: 1.5;
   }
   .home-offer__price-note--muted {
-    color: var(--muted-foreground);
-  }
-  .home-offer__twint {
-    margin: 0.25rem 0 0;
-    font-size: 0.8125rem;
     color: var(--muted-foreground);
   }
   .home-why__lead {

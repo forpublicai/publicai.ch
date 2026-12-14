@@ -1,139 +1,338 @@
 ---
 title: Apertus
-description: Apertus ist ein offenes, in der Schweiz entwickeltes Sprachmodell — im Chat und per API, betrieben von Public AI Switzerland.
+description: Apertus ist das erste grosse, vollständig offene, mehrsprachige Sprachmodell der Schweiz — entwickelt von ETH Zürich, EPFL und CSCS, und über Public AI für alle verfügbar.
+description_en: "Apertus is Switzerland's first large-scale, fully open, multilingual language model — developed by ETH Zurich, EPFL and CSCS, and available to everyone through Public AI."
+description_de: "Wie Apertus entstand, warum das Schweizer Sprachmodell vollständig offen ist und wo du es nutzen kannst — entwickelt von ETH Zürich, EPFL und CSCS."
+description_fr: "Apertus : le premier grand modèle de langue suisse, entièrement ouvert et multilingue, développé par ETH Zurich, l’EPFL et le CSCS."
+description_it: "Primo grande modello linguistico aperto e multilingue della Svizzera, sviluppato da ETH Zurich, EPFL e CSCS e disponibile a tutti tramite Public AI."
+description_rm: "Apertus è il prim grond model linguistic da la Svizra, cumplettamain avert e pluriling — svilupà da l'ETH Turitg, l'EPFL e dal CSCS e disponibel per tuts."
 title_de: Apertus, offen für alle
 title_en: "Apertus, open to all"
 title_fr: "Apertus, ouvert à tous"
 title_it: "Apertus, aperto a tutti"
 title_rm: "Apertus, avert per tuts"
+updatedAt: 2026-12-07
 ---
-
 <!-- locale: de -->
 
-<Lead>Apertus ist ein vollständig offenes, in der Schweiz entwickeltes grosses Sprachmodell</Lead>
+<Lead>Apertus ist das erste grosse, vollständig offene, mehrsprachige Sprachmodell der Schweiz — entwickelt von ETH Zürich, EPFL und CSCS, und über Public AI für alle verfügbar.</Lead>
 
-<StatGrid items={[{ value: "5 Mio.+", label: "Downloads auf Hugging Face" }, { value: "1'800+", label: "unterstützte Sprachen" }, { value: "15 Billionen", label: "Tokens Trainingsdaten" }, { value: "70 Mrd.", label: "Parameter im grössten Modell" }]} />
+<StatGrid items={[{ value: "8B & 70B", label: "Parameter — zwei Modellgrössen" }, { value: "19 Bio. / 17 Bio.", label: "Trainings-Token (Modell 8B / 70B)" }, { value: "1'000+", label: "Sprachen in den Trainingsdaten, 40 % nicht auf Englisch" }, { value: "4 Mio.+", label: "Downloads auf Hugging Face — das meistheruntergeladene Modell Europas" }]} />
 
-## Aus der Schweizer Forschung
+## Was ist Apertus?
 
- Entwickelt von der Swiss AI Initiative rund um EPFL, ETH Zürich und das Supercomputing-Zentrum CSCS.
+Apertus — auf Lateinisch «offen» — ist ein von öffentlichen Institutionen für das Gemeinwohl entwickeltes Sprachmodell. Es wurde von der [Swiss AI Initiative](https://swiss-ai.org) entwickelt, einem nationalen Forschungsprojekt unter der Leitung von ETH Zürich und EPFL zusammen mit dem Swiss National Supercomputing Centre (CSCS), lanciert im Dezember 2023. Anders als kommerzielle Modelle, die hinter verschlossenen Türen entstehen, macht Apertus Architektur, Gewichte, Trainingsdaten und Methoden vollständig zugänglich und überprüfbar.
 
-## Vollständig offen
+## Vollständig offen, aus Prinzip
 
- Modellgewichte, Trainingsrezept und Datengrundlage sind offen zugänglich und prüfbar.
+Alles an Apertus ist öffentlich: Modellgewichte, Quellcode, Trainingsdaten, Trainingsrezepte, Evaluationsmethoden und Ausrichtungsprinzipien. Die Modelle stehen unter der [Apache-2.0-Lizenz](https://apertus-ai.org/docs/tech/licensing/), die es jeder Person erlaubt, sie zu nutzen, zu verändern und weiterzugeben — auch für kommerzielle Zwecke.
 
-## Mehrsprachig und für die Schweiz gebaut
+Die Trainingsdaten stammen ausschliesslich aus öffentlichen, versionierten Quellen unter offenen Lizenzen. Die Opt-outs von Web-Crawlern (robots.txt) werden respektiert — rückwirkend auch für neu hinzugefügte Daten — und ein publizierter, von Fachkreisen geprüfter Mechanismus macht das Auswendiglernen von Trainingsdaten faktisch unmöglich. Jede Datenquelle ist im öffentlichen Transparenzregister der Daten aufgeführt.
 
-Apertus wurde mit über 1'800 Sprachen trainiert, rund zehnmal mehr als vergleichbare Sprachmodelle. Gemeint ist dabei nicht in erster Linie die Übersetzungsqualität, sondern dass viele Kulturen in den Trainingsdaten vertreten sind, darunter auch alle Schweizer Landessprachen.
+## Mehrsprachig von Grund auf
 
-## In der Schweiz trainiert
+Apertus 1.0 wurde auf 15 Billionen Token in über 1'000 Sprachen vortrainiert — 40 % der Daten sind nicht auf Englisch — darunter Sprachen, die in grossen Modellen lange unterrepräsentiert waren, etwa Schweizerdeutsch und Rätoromanisch. Der Tokenizer wurde für sprachenübergreifende Fairness konzipiert, und die Modelle werden an mehrsprachigen Benchmarks wie INCLUDE (44 Sprachen) und Global MMLU evaluiert.
 
- Trainiert auf dem Supercomputer Alps am CSCS in Lugano.
+## In der Schweiz trainiert und gesteuert
+
+Apertus wird auf dem Supercomputer Alps am CSCS in Lugano trainiert — eine Investition von über 10 Millionen GPU-Stunden, finanziert vom CSCS und dem ETH-Rat. Die Swiss AI Initiative vereint Forschende von mehr als zehn akademischen Institutionen und wird vom ETH-Rat mit 20 Millionen CHF für die Jahre 2025–2028 finanziert. Entscheidungen im Apertus-Projekt fallen im Konsens zwischen ETH Zürich, EPFL und CSCS, begleitet von regelmässigen öffentlichen Community-Treffen.
+
+Die Modelle richten sich nach der [Apertus Charter](https://apertus-ai.org/pages/charter/) (v1.0, August 2025): Ausrichtungsprinzipien, die in den verfassungsmässigen Werten und demokratischen Traditionen der Schweiz wurzeln — von überprüften Fakten und Schadensverhütung bis zu menschlicher Handlungsfähigkeit und langfristiger Nachhaltigkeit.
+
+## Die Modellfamilie
+
+| Version | Veröffentlicht | Was sie hinzufügt |
+| --- | --- | --- |
+| Apertus 1.0 | September 2025 | Dichte 8B- und 70B-Modelle; vollständig offene Gewichte, Daten und Methoden; Apache-2.0-Lizenz |
+| Apertus 1.1 | Mai 2026 | Destillierte 0.5B-, 1.5B- und 4B-Modelle für den Einsatz auf Mobilgeräten und im Browser |
+| Apertus 1.5 | Juli 2026 (aktuellste) | Bild- und Audioverständnis, Denkmodus, 262'144-Token-Kontextfenster (4× länger), besserer Werkzeuggebrauch und bessere Befolgung von Anweisungen, stärkere Ausrichtung an der Charter |
+| Apertus 2.0 | geplant Q1 2027 | Ein um eine Grössenordnung grösseres Modell mit einem global gerechteren Vokabular |
+
+Apertus 1.5 setzt das Vortraining von Apertus 1.0 mit 4 Billionen (8B) und 2 Billionen (70B) zusätzlichen Token fort — insgesamt 19 Bio. bzw. 17 Bio. — und seine Gewichte wurden am 24. Juli 2026 auf Hugging Face veröffentlicht. Geplante Termine sind Zielvorgaben und können sich verschieben.
+
+## Verbreitung und Ökosystem
+
+Mit über 4 Millionen Downloads ist Apertus das am häufigsten heruntergeladene Modell aus Europa auf Hugging Face. Einen Monat vor der 1.5-Veröffentlichung evaluierten 15 Organisationen — darunter das Bundesgericht, Swisscom, Infomaniak und Public AI — die Modelle mit rund 50 Ingenieur:innen und Expert:innen. Heute wird Apertus in der Schweiz von Anbietern wie Swisscom und Infomaniak bereitgestellt und weltweit über die Public AI Inference Utility. Im September 2026 begann Proton, Apertus 1.5 in seinen KI-Assistenten Lumo zu integrieren und ihn so Dutzenden Millionen Nutzer:innen zugänglich zu machen. Und die EPFL bezeichnet Apertus als erstes grosses LLM, das den EU AI Act erfüllt.
+
+## Forschung zum Weiterbauen
+
+Das Projekt veröffentlicht seine technischen Berichte offen — der ursprüngliche Apertus-Bericht erschien an der ACL 2026, und «Apertus 1.5: From Open Text Models to Open Multimodal Reasoners» dokumentiert die jüngste Version — zusammen mit begutachteten Arbeiten zu Crawling-Opt-outs, Memorisation, mehrsprachiger Evaluation und effizientem Training.
+
+## Apertus bei Public AI
+
+Wir gehörten zu den Organisationen, die Apertus 1.5 vor der Veröffentlichung evaluiert haben, und wir stellen es allen zur Verfügung: im Chat und über die API.
 
 <CTA title="Apertus im Chat nutzen →" href="https://ask.publicai.ch/" />
 
-<CTA title="Mehr über Apertus" href="https://apertus.swiss" variant="outline" />
+<CTA title="Apertus über die Public AI Inference Utility" href="https://publicai.co" variant="outline" />
+
+<CTA title="Mehr über Apertus" href="https://apertus-ai.org" variant="outline" />
+
+## Quellen
+
+- [Apertus-Projektseite: Über uns, Forschung, Charter](https://apertus-ai.org/pages/about/)
+- [Release-Ankündigungen: Apertus 1.0](https://apertus-ai.org/articles/2025-09-apertus-1-0/) und [Apertus 1.5](https://apertus-ai.org/articles/2026-07-apertus-1-5/)
+- [Pressemitteilung der ETH Zürich, 2. September 2025](https://ethz.ch/en/news-and-events/eth-news/news/2025/09/press-release-apertus-a-fully-open-transparent-multilingual-language-model.html)
+- [ETH-Zürich-News: Apertus in Proton Lumo, 17. September 2026](https://ethz.ch/en/news-and-events/eth-news/news/2026/09/apertus-partners-with-protons-lumo-ai-assistant.html)
+- [EPFL: ETH Zürich und EPFL stärken ihre KI-Zusammenarbeit](https://actu.epfl.ch/news/epfl-and-eth-zurich-enhance-collaboration-to-boost/)
+
+Hinweis: Dieser Abschnitt wurde automatisch übersetzt und kann Fehler enthalten. Er wurde noch nicht von einem Menschen überprüft.
 
 <!-- locale: en -->
 
-<Lead>Apertus is a fully open large language model developed in Switzerland</Lead>
+<Lead>Apertus is Switzerland's first large-scale, fully open, multilingual language model — developed by ETH Zurich, EPFL and CSCS, and available to everyone through Public AI.</Lead>
 
-<StatGrid items={[{ value: "5M+", label: "downloads on Hugging Face" }, { value: "1,800+", label: "supported languages" }, { value: "15 trillion", label: "tokens of training data" }, { value: "70B", label: "parameters in the largest model" }]} />
+<StatGrid items={[{ value: "8B & 70B", label: "parameters — two model sizes" }, { value: "19T / 17T", label: "training tokens (8B / 70B model)" }, { value: "1,000+", label: "languages in the training data, 40% non-English" }, { value: "4M+", label: "downloads on Hugging Face — Europe's most downloaded model" }]} />
 
-## From Swiss research
+## What is Apertus?
 
-Developed by the Swiss AI Initiative around EPFL, ETH Zurich and the CSCS supercomputing centre
+Apertus — Latin for "open" — is a foundation model built by public institutions for the public good. It was developed by the [Swiss AI Initiative](https://swiss-ai.org), a national research effort co-led by ETH Zurich and EPFL together with the Swiss National Supercomputing Centre (CSCS), launched in December 2023. Unlike commercial models developed behind closed doors, Apertus makes its architecture, weights, training data and methods fully accessible and auditable.
 
-## Fully open
+## Fully open, by design
 
-Model weights, training recipe and data basis are openly accessible and auditable
+Everything about Apertus is public: model weights, source code, training data, training recipes, evaluation methods and alignment principles. The models are released under the [Apache 2.0 licence](https://apertus-ai.org/docs/tech/licensing/), which allows anyone to use, modify and distribute them — including for commercial purposes.
 
-## Multilingual and built for Switzerland
+The training data comes exclusively from public, versioned sources under open licences. Web crawlers' opt-outs (robots.txt) are respected — retroactively for newly added data — and a published, peer-reviewed mechanism makes memorisation of training data effectively impossible. Every data source is listed in the public data-transparency record.
 
-Apertus was trained on more than 1,800 languages, around ten times more than comparable language models. This is less about translation quality than about multicultural representation: many cultures are reflected in the training data, including all of Switzerland's national languages.
+## Multilingual by design
 
-## Trained in Switzerland
+Apertus 1.0 was pretrained on 15 trillion tokens across more than 1,000 languages — 40% of the data is non-English — including languages long underrepresented in large models, such as Swiss German and Romansh. The tokenizer was designed for cross-lingual fairness, and the models are evaluated on multilingual benchmarks such as INCLUDE (44 languages) and Global MMLU.
 
-Trained on the Alps supercomputer at CSCS in Lugano
+## Trained and governed in Switzerland
+
+Apertus is trained on the Alps supercomputer at CSCS in Lugano — an investment of over 10 million GPU hours, funded by CSCS and the ETH Board. The Swiss AI Initiative brings together researchers from more than ten academic institutions and is funded with CHF 20 million by the ETH Board for 2025–2028. Decisions in the Apertus project are made by consensus across ETH Zurich, EPFL and CSCS, with regular public community meetings.
+
+The models are aligned with the [Apertus Charter](https://apertus-ai.org/pages/charter/) (v1.0, August 2025): alignment principles rooted in Switzerland's constitutional values and democratic traditions — from verified facts and harm prevention to human agency and long-term sustainability.
+
+## The model family
+
+| Version | Released | What it adds |
+| --- | --- | --- |
+| Apertus 1.0 | September 2025 | Dense 8B and 70B models; fully open weights, data and methods; Apache 2.0 licence |
+| Apertus 1.1 | May 2026 | Distilled 0.5B, 1.5B and 4B models for mobile and browser use |
+| Apertus 1.5 | July 2026 (latest) | Image and audio understanding, thinking mode, 262,144-token context window (4× longer), better tool use and instruction following, stronger Charter alignment |
+| Apertus 2.0 | planned Q1 2027 | A model an order of magnitude larger, with a more globally fair vocabulary |
+
+Apertus 1.5 continues the pretraining of Apertus 1.0 with 4 trillion (8B) and 2 trillion (70B) additional tokens — 19T and 17T in total — and its weights were released on Hugging Face on 24 July 2026. Planned dates are targets and may shift.
+
+## Adoption and ecosystem
+
+With over 4 million downloads, Apertus is the most downloaded model from Europe on Hugging Face. One month before the 1.5 release, 15 organisations — including the Federal Court, Swisscom, Infomaniak and Public AI — evaluated the models with around 50 engineers and experts. Today, Apertus is served in Switzerland by providers such as Swisscom and Infomaniak, and worldwide through the Public AI Inference Utility. In September 2026, Proton began integrating Apertus 1.5 into its AI assistant Lumo, making it available to tens of millions of users. And EPFL describes Apertus as the first major LLM compliant with the EU AI Act.
+
+## Research you can build on
+
+The project publishes its technical reports openly — the original Apertus report appeared at ACL 2026, and "Apertus 1.5: From Open Text Models to Open Multimodal Reasoners" documents the latest release — alongside peer-reviewed work on crawling opt-outs, memorisation, multilingual evaluation and efficient training.
+
+## Apertus at Public AI
+
+We were among the organisations that evaluated Apertus 1.5 before its release, and we serve it to everyone: in the chat and via the API.
 
 <CTA title="Use Apertus in the chat →" href="https://ask.publicai.ch/" />
 
-<CTA title="More about Apertus" href="https://apertus.swiss" variant="outline" />
+<CTA title="Apertus via the Public AI Inference Utility" href="https://publicai.co" variant="outline" />
+
+<CTA title="More about Apertus" href="https://apertus-ai.org" variant="outline" />
+
+## Sources
+
+- [Apertus project site: About, Research, Charter](https://apertus-ai.org/pages/about/)
+- [Release announcements: Apertus 1.0](https://apertus-ai.org/articles/2025-09-apertus-1-0/) and [Apertus 1.5](https://apertus-ai.org/articles/2026-07-apertus-1-5/)
+- [ETH Zurich press release, 2 September 2025](https://ethz.ch/en/news-and-events/eth-news/news/2025/09/press-release-apertus-a-fully-open-transparent-multilingual-language-model.html)
+- [ETH Zurich news: Apertus in Proton's Lumo, 17 September 2026](https://ethz.ch/en/news-and-events/eth-news/news/2026/09/apertus-partners-with-protons-lumo-ai-assistant.html)
+- [EPFL: ETH Zurich and EPFL enhance their AI collaboration](https://actu.epfl.ch/news/epfl-and-eth-zurich-enhance-collaboration-to-boost/)
+
 
 <!-- locale: fr -->
 
-<Lead>Apertus est un grand modèle de langue entièrement ouvert, développé en Suisse</Lead>
+<Lead>Apertus est le premier grand modèle de langue entièrement ouvert et multilingue, développé en Suisse par ETH Zurich, l’EPFL et le CSCS, et accessible à tout le monde via Public AI.</Lead>
 
-<StatGrid items={[{ value: "5 mio+", label: "téléchargements sur Hugging Face" }, { value: "1800+", label: "langues prises en charge" }, { value: "15 billions", label: "de tokens d'entraînement" }, { value: "70 mrd", label: "de paramètres pour le plus grand modèle" }]} />
+<StatGrid items={[{ value: "8B & 70B", label: "paramètres — deux tailles de modèle" }, { value: "19 T / 17 T", label: "tokens d’entraînement (modèle 8B / 70B)" }, { value: "1 000+", label: "langues dans les données d’entraînement, 40 % non anglophones" }, { value: "4 M+", label: "téléchargements sur Hugging Face — le modèle européen le plus téléchargé" }]} />
 
-## Issu de la recherche suisse
+## Qu’est-ce qu’Apertus ?
 
-Développé par la Swiss AI Initiative autour de l'EPFL, de l'ETH Zurich et du centre de supercalcul CSCS
+Apertus — « ouvert » en latin — est un modèle de fondation construit par des institutions publiques pour le bien commun. Il a été développé par la [Swiss AI Initiative](https://swiss-ai.org), un effort de recherche national co-dirigé par ETH Zurich et l’EPFL avec le Centre suisse de calcul scientifique (CSCS), lancé en décembre 2023. Contrairement aux modèles commerciaux développés à huis clos, Apertus rend son architecture, ses poids, ses données d’entraînement et ses méthodes entièrement accessibles et vérifiables.
 
-## Entièrement ouvert
+## Entièrement ouvert, par conception
 
-Les poids du modèle, la recette d'entraînement et les données sont ouvertement accessibles et vérifiables
+Tout ce qui concerne Apertus est public : poids du modèle, code source, données d’entraînement, recettes d’entraînement, méthodes d’évaluation et principes d’alignement. Les modèles sont publiés sous licence [Apache 2.0](https://apertus-ai.org/docs/tech/licensing/), qui permet à chacun·e de les utiliser, de les modifier et de les distribuer — y compris à des fins commerciales.
 
-## Multilingue et conçu pour la Suisse
+Les données d’entraînement proviennent exclusivement de sources publiques et versionnées, sous licences ouvertes. Les exclusions des robots d’exploration (robots.txt) sont respectées — rétroactivement pour les données nouvellement ajoutées — et un mécanisme publié et revu par des pairs rend la mémorisation des données d’entraînement pratiquement impossible. Chaque source de données est répertoriée dans le registre public de transparence des données.
 
-Apertus a été entraîné sur plus de 1800 langues, environ dix fois plus que les modèles de langue comparables. Il s'agit moins de la qualité de traduction que de la représentation multiculturelle : de nombreuses cultures sont présentes dans les données d'entraînement, y compris toutes les langues nationales suisses.
+## Multilingue par conception
 
-## Entraîné en Suisse
+Apertus 1.0 a été préentraîné sur 15 billions de tokens dans plus de 1 000 langues — 40 % des données ne sont pas en anglais — y compris des langues longtemps sous-représentées dans les grands modèles, comme l’allemand de Suisse et le romanche. Le tokenizer a été conçu pour l’équité entre les langues, et les modèles sont évalués sur des benchmarks multilingues tels qu’INCLUDE (44 langues) et Global MMLU.
 
-Entraîné sur le supercalculateur Alps au CSCS à Lugano
+## Entraîné et gouverné en Suisse
+
+Apertus est entraîné sur le supercalculateur Alps du CSCS à Lugano — un investissement de plus de 10 millions d’heures GPU, financé par le CSCS et le Conseil des EPF. La Swiss AI Initiative réunit des chercheur·euses de plus de dix institutions académiques et est financée à hauteur de 20 millions de CHF par le Conseil des EPF pour la période 2025–2028. Les décisions du projet Apertus se prennent par consensus entre ETH Zurich, l’EPFL et le CSCS, avec des réunions publiques régulières avec la communauté.
+
+Les modèles sont alignés sur l’[Apertus Charter](https://apertus-ai.org/pages/charter/) (v1.0, août 2025) : des principes d’alignement ancrés dans les valeurs constitutionnelles de la Suisse et ses traditions démocratiques — des faits vérifiés à la prévention des préjudices, en passant par l’autonomie des personnes et la durabilité à long terme.
+
+## La famille de modèles
+
+| Version | Date de sortie | Ce qu’elle apporte |
+| --- | --- | --- |
+| Apertus 1.0 | septembre 2025 | Modèles denses 8B et 70B ; poids, données et méthodes entièrement ouverts ; licence Apache 2.0 |
+| Apertus 1.1 | mai 2026 | Modèles distillés 0.5B, 1.5B et 4B pour une utilisation sur mobile et navigateur |
+| Apertus 1.5 | juillet 2026 (le plus récent) | Compréhension des images et de l’audio, mode réflexion, fenêtre de contexte de 262 144 tokens (4× plus longue), meilleur usage des outils et meilleure exécution des instructions, alignement renforcé sur l’Apertus Charter |
+| Apertus 2.0 | prévu au T1 2027 | Un modèle d’un ordre de grandeur plus grand, avec un vocabulaire plus équitable à l’échelle mondiale |
+
+Apertus 1.5 poursuit le préentraînement d’Apertus 1.0 avec 4 billions (8B) et 2 billions (70B) de tokens supplémentaires — 19 T et 17 T au total — et ses poids ont été publiés sur Hugging Face le 24 juillet 2026. Les dates prévues sont des objectifs et peuvent évoluer.
+
+## Adoption et écosystème
+
+Avec plus de 4 millions de téléchargements, Apertus est le modèle européen le plus téléchargé sur Hugging Face. Un mois avant la sortie de la version 1.5, 15 organisations — dont le Tribunal fédéral, Swisscom, Infomaniak et Public AI — ont évalué les modèles avec environ 50 ingénieur·es et expert·es. Aujourd’hui, Apertus est hébergé en Suisse par des fournisseurs tels que Swisscom et Infomaniak, et dans le monde entier via le Public AI Inference Utility. En septembre 2026, Proton a commencé à intégrer Apertus 1.5 dans son assistant IA Lumo, le rendant accessible à des dizaines de millions d’utilisateur·rices. Et l’EPFL décrit Apertus comme le premier grand LLM conforme au règlement européen sur l’IA (EU AI Act).
+
+## Une recherche sur laquelle s’appuyer
+
+Le projet publie ses rapports techniques ouvertement — le rapport original d’Apertus a été présenté à ACL 2026, et « Apertus 1.5: From Open Text Models to Open Multimodal Reasoners » documente la dernière version — ainsi que des travaux revus par des pairs sur les exclusions des robots d’exploration, la mémorisation, l’évaluation multilingue et l’entraînement efficace.
+
+## Apertus chez Public AI
+
+Nous faisions partie des organisations ayant évalué Apertus 1.5 avant sa publication, et nous le servons à tout le monde : dans le chat et via l’API.
 
 <CTA title="Utiliser Apertus dans le chat →" href="https://ask.publicai.ch/" />
 
-<CTA title="En savoir plus sur Apertus" href="https://apertus.swiss" variant="outline" />
+<CTA title="Apertus via le Public AI Inference Utility" href="https://publicai.co" variant="outline" />
+
+<CTA title="En savoir plus sur Apertus" href="https://apertus-ai.org" variant="outline" />
+
+## Sources
+
+- [Site du projet Apertus : à propos, recherche et Apertus Charter](https://apertus-ai.org/pages/about/)
+- [Annonces de sortie : Apertus 1.0](https://apertus-ai.org/articles/2025-09-apertus-1-0/) et [Apertus 1.5](https://apertus-ai.org/articles/2026-07-apertus-1-5/)
+- [Communiqué de presse d’ETH Zurich, 2 septembre 2025](https://ethz.ch/en/news-and-events/eth-news/news/2025/09/press-release-apertus-a-fully-open-transparent-multilingual-language-model.html)
+- [Actualité d’ETH Zurich : Apertus dans Lumo de Proton, 17 septembre 2026](https://ethz.ch/en/news-and-events/eth-news/news/2026/09/apertus-partners-with-protons-lumo-ai-assistant.html)
+- [EPFL : ETH Zurich et l’EPFL renforcent leur collaboration en IA](https://actu.epfl.ch/news/epfl-and-eth-zurich-enhance-collaboration-to-boost/)
+
+Remarque : cette section a été traduite automatiquement et peut contenir des erreurs ; elle n’a pas encore été relue par un humain.
 
 <!-- locale: it -->
 
-<Lead>Apertus è un grande modello linguistico completamente aperto, sviluppato in Svizzera</Lead>
+<Lead>Apertus è il primo modello linguistico su larga scala, completamente aperto e multilingue della Svizzera — sviluppato da ETH Zurich, EPFL e CSCS, e disponibile per tutti tramite Public AI.</Lead>
 
-<StatGrid items={[{ value: "5 mln+", label: "download su Hugging Face" }, { value: "1800+", label: "lingue supportate" }, { value: "15 bilioni", label: "di token di addestramento" }, { value: "70 mld", label: "di parametri nel modello più grande" }]} />
+<StatGrid items={[{ value: "8B & 70B", label: "parametri — due dimensioni del modello" }, { value: "19T / 17T", label: "token di addestramento (modello 8B / 70B)" }, { value: "1.000+", label: "lingue nei dati di addestramento, il 40% non in inglese" }, { value: "4 mln+", label: "download su Hugging Face — il modello più scaricato d’Europa" }]} />
 
-## Dalla ricerca svizzera
+## Che cos’è Apertus?
 
-Sviluppato dalla Swiss AI Initiative attorno a EPFL, ETH Zurigo e il centro di supercalcolo CSCS
+Apertus — in latino «aperto» — è un modello di base costruito da istituzioni pubbliche per il bene comune. È stato sviluppato dalla [Swiss AI Initiative](https://swiss-ai.org), uno sforzo nazionale di ricerca co-guidato da ETH Zurich ed EPFL insieme al Centro nazionale svizzero di supercalcolo (CSCS), lanciato a dicembre 2023. A differenza dei modelli commerciali sviluppati a porte chiuse, Apertus rende la propria architettura, i pesi, i dati di addestramento e i metodi completamente accessibili e verificabili.
 
-## Completamente aperto
+## Completamente aperto, per scelta
 
-Pesi del modello, ricetta di addestramento e base dati sono apertamente accessibili e verificabili
+Tutto ciò che riguarda Apertus è pubblico: pesi del modello, codice sorgente, dati di addestramento, ricette di addestramento, metodi di valutazione e principi di allineamento. I modelli sono rilasciati con [licenza Apache 2.0](https://apertus-ai.org/docs/tech/licensing/), che consente a chiunque di usarli, modificarli e distribuirli — anche per scopi commerciali.
 
-## Multilingue e costruito per la Svizzera
+I dati di addestramento provengono esclusivamente da fonti pubbliche e versionate con licenze aperte. Le rinunce dei crawler web (robots.txt) vengono rispettate — anche retroattivamente per i dati aggiunti in seguito — e un meccanismo pubblicato e revisionato tra pari rende praticamente impossibile la memorizzazione dei dati di addestramento. Ogni fonte di dati è elencata nel registro pubblico di trasparenza dei dati.
 
-Apertus è stato addestrato su oltre 1800 lingue, circa dieci volte più dei modelli linguistici comparabili. Non si tratta tanto della qualità della traduzione quanto della rappresentazione multiculturale: molte culture sono presenti nei dati di addestramento, comprese tutte le lingue nazionali svizzere.
+## Multilingue per scelta
 
-## Addestrato in Svizzera
+Apertus 1.0 è stato pre-addestrato su 15 bilioni di token in oltre 1.000 lingue — il 40% dei dati non è in inglese — incluse lingue a lungo sottorappresentate nei grandi modelli, come il tedesco svizzero e il romancio. Il tokenizzatore è stato progettato per l’equità interlinguistica e i modelli sono valutati su benchmark multilingue come INCLUDE (44 lingue) e Global MMLU.
 
-Addestrato sul supercomputer Alps al CSCS di Lugano
+## Addestrato e governato in Svizzera
+
+Apertus è addestrato sul supercomputer Alps del CSCS a Lugano — un investimento di oltre 10 milioni di ore GPU, finanziato dal CSCS e dall’ETH Board. La Swiss AI Initiative riunisce chi fa ricerca in oltre dieci istituzioni accademiche ed è finanziata con CHF 20 milioni dall’ETH Board per il periodo 2025–2028. Le decisioni nel progetto Apertus vengono prese per consenso tra ETH Zurich, EPFL e CSCS, con regolari incontri pubblici della comunità.
+
+I modelli sono allineati con l’[Apertus Charter](https://apertus-ai.org/pages/charter/) (v1.0, agosto 2025): principi di allineamento radicati nei valori costituzionali e nelle tradizioni democratiche della Svizzera — dai fatti verificati alla prevenzione dei danni, fino all’autonomia delle persone e alla sostenibilità a lungo termine.
+
+## La famiglia di modelli
+
+| Versione | Rilasciata | Cosa aggiunge |
+| --- | --- | --- |
+| Apertus 1.0 | Settembre 2025 | Modelli densi 8B e 70B; pesi, dati e metodi completamente aperti; licenza Apache 2.0 |
+| Apertus 1.1 | Maggio 2026 | Modelli distillati da 0,5B, 1,5B e 4B per l’uso su dispositivi mobili e browser |
+| Apertus 1.5 | Luglio 2026 (più recente) | Comprensione di immagini e audio, modalità di ragionamento, finestra di contesto da 262,144 token (4× più lunga), uso migliore degli strumenti e migliore seguimento delle istruzioni, allineamento più forte alla Charter |
+| Apertus 2.0 | Prevista Q1 2027 | Un modello di un ordine di grandezza superiore, con un vocabolario più equo a livello globale |
+
+Apertus 1.5 continua il pre-addestramento di Apertus 1.0 con 4 bilioni (8B) e 2 bilioni (70B) di token aggiuntivi — 19T e 17T in totale — e i suoi pesi sono stati rilasciati su Hugging Face il 24 luglio 2026. Le date previste sono obiettivi e potrebbero cambiare.
+
+## Adozione ed ecosistema
+
+Con oltre 4 milioni di download, Apertus è il modello europeo più scaricato su Hugging Face. Un mese prima del rilascio della 1.5, 15 organizzazioni — tra cui la Corte federale, Swisscom, Infomaniak e Public AI — hanno valutato i modelli con circa 50 persone esperte. Oggi Apertus è offerto in Svizzera da fornitori come Swisscom e Infomaniak, e in tutto il mondo tramite la Public AI Inference Utility. A settembre 2026 Proton ha iniziato a integrare Apertus 1.5 nel proprio assistente IA Lumo, rendendolo disponibile a decine di milioni di persone. L’EPFL descrive inoltre Apertus come il primo grande LLM conforme all’EU AI Act.
+
+## Ricerca su cui costruire
+
+Il progetto pubblica apertamente i propri rapporti tecnici: il rapporto originale su Apertus è apparso ad ACL 2026 e «Apertus 1.5: From Open Text Models to Open Multimodal Reasoners» documenta la versione più recente, insieme a lavori con revisione tra pari su rinunce al crawling, memorizzazione, valutazione multilingue ed addestramento efficiente.
+
+## Apertus in Public AI
+
+Eravamo tra le organizzazioni che hanno valutato Apertus 1.5 prima del rilascio, e lo mettiamo a disposizione di tutti: nella chat e tramite l’API.
 
 <CTA title="Usa Apertus nella chat →" href="https://ask.publicai.ch/" />
 
-<CTA title="Di più su Apertus" href="https://apertus.swiss" variant="outline" />
+<CTA title="Apertus tramite la Public AI Inference Utility" href="https://publicai.co" variant="outline" />
+
+<CTA title="Di più su Apertus" href="https://apertus-ai.org" variant="outline" />
+
+## Fonti
+
+- [Sito del progetto Apertus: About, Research, Apertus Charter](https://apertus-ai.org/pages/about/)
+- [Comunicati di rilascio: Apertus 1.0](https://apertus-ai.org/articles/2025-09-apertus-1-0/) e [Apertus 1.5](https://apertus-ai.org/articles/2026-07-apertus-1-5/)
+- [Comunicato stampa ETH Zurich, 2 settembre 2025](https://ethz.ch/en/news-and-events/eth-news/news/2025/09/press-release-apertus-a-fully-open-transparent-multilingual-language-model.html)
+- [Notizie ETH Zurich: Apertus nell’assistente Lumo di Proton, 17 settembre 2026](https://ethz.ch/en/news-and-events/eth-news/news/2026/09/apertus-partners-with-protons-lumo-ai-assistant.html)
+- [EPFL: ETH Zurich ed EPFL rafforzano la loro collaborazione sull’IA](https://actu.epfl.ch/news/epfl-and-eth-zurich-enhance-collaboration-to-boost/)
+
+Nota: questa sezione è stata tradotta automaticamente, potrebbe contenere errori e non è ancora stata revisionata da una persona.
 
 <!-- locale: rm -->
 
-<Lead>Apertus è in grond model linguistic cumplettamain avert, svilupà en la Svizra</Lead>
+<Lead>Apertus è il prim grond model linguistic da grond'eira, cumplettamain avert e pluriling, da la Svizra — svilupà da l'ETH Turitg, l'EPFL e dal CSCS, e disponibel per tuts tras Public AI.</Lead>
 
-<StatGrid items={[{ value: "5 mio.+", label: "downloads sin Hugging Face" }, { value: "1800+", label: "linguas sustegnidas" }, { value: "15 billiuns", label: "tokens da datas d'instrucziun" }, { value: "70 mia.", label: "parameters en il model il pli grond" }]} />
+<StatGrid items={[{ value: "8B & 70B", label: "parameters — duas grandrezas da model" }, { value: "19T / 17T", label: "tokens d'instrucziun (model 8B / 70B)" }, { value: "1'000+", label: "linguas en las datas d'instrucziun, 40% betg englais" }, { value: "4 mio.+", label: "downloads sin Hugging Face — il model il pli telechargià da l'Europa" }]} />
 
-## Da la retschertga svizra
+## Tge è Apertus?
 
-Svilupà da la Swiss AI Initiative enturn l'EPFL, l'ETH Turitg ed il center da supercalcul CSCS
+Apertus — latin per «avert» — è in model da basa construì da instituziuns publicas per il bain cuminaivel. El è vegnì svilupà da la [Swiss AI Initiative](https://swiss-ai.org), in project da retschertga naziunal che l'ETH Turitg e l'EPFL mainan ensemen cun il Center naziunal svizzer da supercalcul (CSCS), lancià il december 2023. A differenza da models commerzials svilupads davos portes serreadas, rendescha Apertus sia architectura, ils pais, las datas d'instrucziun e las metodas cumplettamain accessibels e verifitgabels.
 
-## Cumplettamain avert
+## Cumplettamain avert, cun intenziun
 
-Ils pais dal model, la recepta d'instrucziun e la basa da datas èn avertamain accessibels e verifitgabels
+Tut quai ch'è davart Apertus è public: ils pais dal model, il codi da funtauna, las datas d'instrucziun, las recepas d'instrucziun, las metodas d'evaluaziun e ils principis d'aliament. Ils models èn publitgads sut la [licenza Apache 2.0](https://apertus-ai.org/docs/tech/licensing/), che permetta a tuts d'utilisar, midar e derasar ils — inclus per finamiras commerzialas.
 
-## Plurilingual e construì per la Svizra
+Las datas d'instrucziun vegnan exclusivamain da funtaunas publicas cun versiun, sut licenzas avertas. Ils opt-outs da crawlers dal web (robots.txt) vegnan respectads — er retroactivamain per datas novellas — e in mecanissem publitgà e examinà scientificamain datg che la memorisaziun da datas d'instrucziun è prakticamain impussaivla. Mintga funtauna da datas è registrada en il register public da transparenza da datas.
 
-Apertus è vegnì instruì cun dapli che 1800 linguas, circa diesch giadas dapli che models linguistics cumparegliabels. I na va betg en emprima lingia per la qualitad da translaziun, mabain per la represchentaziun multiculturala: bleras culturas èn preschentas en las datas d'instrucziun, er tut las linguas naziunalas svizras.
+## Plurilingual cun intenziun
 
-## Instruì en la Svizra
+Apertus 1.0 è vegnì preinstruì cun 15 billiuns tokens sin dapli che 1'000 linguas — 40% da las datas èn betg englaisas — inclusiv linguas ch'èn stadas ditg sutrepresentadas en gronds models, sco il tudestg svizzer e il rumantsch. Il tokenizer è vegnì cuncepì per l'equitat tranter las linguas, e ils models vegnan evaluads sin benchmarks plurilings sco INCLUDE (44 linguas) e Global MMLU.
 
-Instruì sin il supercomputer Alps al CSCS a Lugano
+## Instruì e guvernà en la Svizra
+
+Apertus vegn instruì sin il supercomputer Alps al CSCS a Lugano — ina investiziun da dapli che 10 milliuns uras GPU, finanzia dal CSCS e dal ETH Board. La Swiss AI Initiative rimna persunas da retschertga da dapli che diesch instituziuns academicas e vegn finanzia cun 20 milliuns CHF dal ETH Board per 2025–2028. Las decisiuns en il project Apertus vegnan prendidas tenor consensus tranter l'ETH Turitg, l'EPFL e il CSCS, cun radunanzas publicas regulalas da la cumunitad.
+
+Ils models èn aliads cun l'[Apertus Charter](https://apertus-ai.org/pages/charter/) (v1.0, avust 2025): principis d'aliament cun ragischs en las valurs constituziunalas da la Svizra e sias tradiziuns democraticas — da fatgs verifitgads e prevenziun da donn fin a l'agenziad umana e la sostenibilitad a lunga durada.
+
+## La famiglia da models
+
+| Versiun | Publitgada | Tge ch'ella agiunta |
+| --- | --- | --- |
+| Apertus 1.0 | Settember 2025 | Models dense 8B e 70B; pais, datas e metodas cumplettamain averts; licencia Apache 2.0 |
+| Apertus 1.1 | Matg 2026 | Models distillads 0.5B, 1.5B e 4B per l'utilisaziun mobila e cun navigatur |
+| Apertus 1.5 | Fanadur 2026 (il pli nov) | Capir maletgs e tun, modus da pensar, finistra da context da 262'144 tokens (4× pli lunga), meglier utilisaziun d'aischs e suandaziun d'instrucziuns, pli ferma aliament cun la Charter |
+| Apertus 2.0 | Previs Q1 2027 | In model pli grond d'in urden da grondezza, cun in vocabular globalmain pli gist |
+
+Apertus 1.5 cuntinuescha la preinstrucziun d'Apertus 1.0 cun 4 billiuns (8B) e 2 billiuns (70B) tokens supplementars — 19T e 17T en total — e ses pais èn vegnids publitgads sin Hugging Face ils 24 da fanadur 2026. Datas previsas èn metas e pon sa midar.
+
+## Adopziun ed ecosistem
+
+Cun dapli che 4 milliuns downloads è Apertus il model il pli telechargià da l'Europa sin Hugging Face. In mais avant la publicaziun da la 1.5 han 15 organisaziuns — tranter auter il Tribunal federal, Swisscom, Infomaniak e Public AI — evaluà ils models cun var 50 inschigners ed experts. Oz vegn Apertus furnì en la Svizra da purschiders sco Swisscom e Infomaniak, e en tut il mund tras il Public AI Inference Utility. Il settember 2026 ha Proton cumenzà d'integrar Apertus 1.5 en ses assistent d'IA Lumo, uschia ch'el è disponibel per dischenas milliuns utilisaders. E l'EPFL descriva Apertus sco il prim grond LLM conform cun la EU AI Act.
+
+## Retschertga sco basa per tes projects
+
+Il project publitgescha ses rapports tecnics avertamain — il rapport original dad Apertus è cumparì a l'ACL 2026, e «Apertus 1.5: From Open Text Models to Open Multimodal Reasoners» documentescha la publicaziun la pli nova — sper lavurs examinadas scientificamain davart opt-outs da crawling, memorisaziun, evaluaziun plurilingua ed instrucziun effizienta.
+
+## Apertus tar Public AI
+
+Nus èn stads tranter las organisaziuns ch'han evaluà Apertus 1.5 avant sia publicaziun, e nus al furnin a tuts: en il chat e via l'API.
 
 <CTA title="Duvrar Apertus en il chat →" href="https://ask.publicai.ch/" />
 
-<CTA title="Dapli davart Apertus" href="https://apertus.swiss" variant="outline" />
+<CTA title="Apertus via il Public AI Inference Utility" href="https://publicai.co" variant="outline" />
+
+<CTA title="Dapli davart Apertus" href="https://apertus-ai.org" variant="outline" />
+
+## Fontaunas
+
+- [Pagina d'internet dal project Apertus: Davart nus, Retschertga, Charter](https://apertus-ai.org/pages/about/)
+- [Anunzis da publicaziun: Apertus 1.0](https://apertus-ai.org/articles/2025-09-apertus-1-0/) e [Apertus 1.5](https://apertus-ai.org/articles/2026-07-apertus-1-5/)
+- [Communiqué da pressa da l'ETH Turitg, 2 da settember 2025](https://ethz.ch/en/news-and-events/eth-news/news/2025/09/press-release-apertus-a-fully-open-transparent-multilingual-language-model.html)
+- [Novitads da l'ETH Turitg: Apertus en il Lumo da Proton, 17 da settember 2026](https://ethz.ch/en/news-and-events/eth-news/news/2026/09/apertus-partners-with-protons-lumo-ai-assistant.html)
+- [EPFL: L'ETH Turitg e l'EPFL rinforzan lur cooperaziun davart l'IA](https://actu.epfl.ch/news/epfl-and-eth-zurich-enhance-collaboration-to-boost/)
+
+Indicaziun: Questa secziun è vegnida translatada automaticamain e po cuntegnir errurs; ella n'è anc betg stada revidida d'ina persuna.

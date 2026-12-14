@@ -15,6 +15,7 @@ import { FigureRow } from "~/components/mdx/figure-row";
 import { Lead } from "~/components/mdx/lead";
 import { LinkRow } from "~/components/mdx/link-row";
 import { PosterGrid } from "~/components/mdx/poster-grid";
+import { RaiseNowEmbed } from "~/components/mdx/raisenow-embed";
 import {
   ProgressBars,
   ProgressChart,
@@ -42,6 +43,7 @@ export {
   Lead,
   LinkRow,
   PosterGrid,
+  RaiseNowEmbed,
   ProgressBars,
   ProgressChart,
   ProgressFigure,

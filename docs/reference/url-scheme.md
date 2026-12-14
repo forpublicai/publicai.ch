@@ -12,7 +12,8 @@ This reference lists every URL shape the site produces, the rules behind them, a
 | News article `<slug>`          | `/news/<slug>/`                   | `/<locale>/news/<slug>/`                |
 | Author directory               | `/authors/`                       | `/<locale>/authors/`                    |
 | Author page `<id>`             | `/authors/<id>/`                  | `/<locale>/authors/<id>/`               |
-| Unknown address                | `/404.html` (host fallback) plus the client-side localised 404 | localised by URL prefix |
+| Unknown address                | client-side localised 404 catch-all; static hosts serve `/404.html` (SPA fallback stub) | localised by URL prefix |
+| Generic error stubs            | `/500.html`, `/503.html` (SPA fallback stubs; the catch-all renders the localized generic error page for them) + root `ErrorBoundary` for runtime errors | EN stubs; runtime boundary localised by URL prefix |
 
 ## Rules
 
