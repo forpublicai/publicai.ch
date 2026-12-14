@@ -85,6 +85,18 @@ test.describe("smoke: key pages", () => {
     await page.goto("/does-not-exist/");
     await expect(page.locator("h1")).toContainText(/Page not found|Seite nicht gefunden/);
   });
+
+  test("404 is localized by URL prefix", async ({ page }) => {
+    await page.goto("/de/does-not-exist/");
+    await expect(page.locator("h1")).toContainText("Seite nicht gefunden");
+  });
+
+  test("static error stubs render the generic error page", async ({ page }) => {
+    await page.goto("/500.html");
+    await expect(page.locator("h1")).toContainText("Something went wrong");
+    await page.goto("/503.html");
+    await expect(page.locator("h1")).toContainText("Something went wrong");
+  });
 });
 
 test.describe("language switcher", () => {

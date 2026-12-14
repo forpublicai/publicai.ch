@@ -58,6 +58,27 @@ export const chromeStrings = {
     },
     home: { en: "Home", de: "Startseite", fr: "Accueil", it: "Home", rm: "Pagina iniziala" },
   },
+  // Generic error page (error): rendered by the root ErrorBoundary for
+  // uncaught runtime errors and by the catch-all for the static 500.html /
+  // 503.html stubs. Copy intent: short, honest, one action (Home).
+  error: {
+    kicker: { en: "Error", de: "Fehler", fr: "Erreur", it: "Errore", rm: "Errur" },
+    title: {
+      en: "Something went wrong",
+      de: "Etwas ist schiefgelaufen",
+      fr: "Une erreur est survenue",
+      it: "Qualcosa è andato storto",
+      rm: "Insatge è schlià",
+    },
+    body: {
+      en: "An unexpected error occurred. Please try again — and if the problem persists, get in touch with us.",
+      de: "Ein unerwarteter Fehler ist aufgetreten. Bitte versuche es erneut — wenn das Problem weiterhin besteht, melde dich bei uns.",
+      fr: "Une erreur inattendue s'est produite. Veuillez réessayer — si le problème persiste, contactez-nous.",
+      it: "Si è verificato un errore imprevisto. Riprova — se il problema persiste, contattaci.",
+      rm: "In errur nunspetgada è capità. Emprova anc inagada — sche il problem düra, contactescha nus.",
+    },
+    home: { en: "Home", de: "Startseite", fr: "Accueil", it: "Home", rm: "Pagina iniziala" },
+  },
   //: visible notice when a missing-locale section falls back.
   // "{source}" interpolates the source-language name (LANGUAGE_NAMES[locale]).
   fallbackNotice: {
