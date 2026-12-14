@@ -253,6 +253,26 @@
     ],
     "redirects": [
       {
+        "from": "/news/2026-12-03-snad-pre-print/",
+        "to": "/news/2026-12-09-snad-pre-print/"
+      },
+      {
+        "from": "/de/news/2026-12-03-snad-pre-print/",
+        "to": "/de/news/2026-12-09-snad-pre-print/"
+      },
+      {
+        "from": "/fr/news/2026-12-03-snad-pre-print/",
+        "to": "/fr/news/2026-12-09-snad-pre-print/"
+      },
+      {
+        "from": "/it/news/2026-12-03-snad-pre-print/",
+        "to": "/it/news/2026-12-09-snad-pre-print/"
+      },
+      {
+        "from": "/rm/news/2026-12-03-snad-pre-print/",
+        "to": "/rm/news/2026-12-09-snad-pre-print/"
+      },
+      {
         "from": "/gruendung/",
         "to": "/news/2026-08-28-cooperative-founding/"
       },
