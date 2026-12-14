@@ -22,8 +22,11 @@ const root = process.argv[3] ?? "build/client";
 
 async function walk(dir) {
   const entries = await readdir(dir, { withFileTypes: true });
+  // Skip dotfiles (e.g. `.deploy-running` left in local-path by the FTP
+  // deploy action), while still checking `.well-known` if ever added.
+  const visible = entries.filter((e) => !e.name.startsWith(".") || e.name === ".well-known");
   const files = await Promise.all(
-    entries.map((e) => (e.isDirectory() ? walk(join(dir, e.name)) : [join(dir, e.name)])),
+    visible.map((e) => (e.isDirectory() ? walk(join(dir, e.name)) : [join(dir, e.name)])),
   );
   return files.flat();
 }

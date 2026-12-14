@@ -15,6 +15,10 @@ test.describe("smoke: locale homes", () => {
       // H1 = the hero heading (mockup copy), site name lives in the header.
       await expect(page.locator("h1")).toBeVisible();
       await expect(page.locator("header")).toContainText(/Public AI/);
+      await expect(page.locator(".site-header__logo")).toHaveAttribute(
+        "src",
+        "/assets/logos/logo-switzerland-en.png",
+      );
       await expect(page.locator("footer")).toBeVisible();
       await expect(page.locator("main")).toBeVisible();
     });
@@ -60,16 +64,23 @@ test.describe("smoke: key pages", () => {
     await expect(cta).toHaveAttribute("href", "https://members.publicai.ch/");
   });
 
-  test("hero 'Become a member' button leads to the RaiseNow payment page", async ({ page }) => {
+  test("hero 'Become a member' button leads to the statutes-gated RaiseNow payment page", async ({ page }) => {
     await page.goto("/");
     const heroCta = page.locator(".home-hero__actions a.pill--primary");
     await expect(heroCta).toContainText("Become a member");
     await heroCta.click();
     await expect(page).toHaveURL(/\/members\/$/);
+    const scrollBox = page.locator(".statutes-gate__scroll");
+    await expect(scrollBox).toBeVisible();
+    await expect(scrollBox).toContainText("Genossenschaft Public AI Switzerland");
+    const checkbox = page.locator(".statutes-gate__input");
+    await expect(checkbox).not.toBeChecked();
+    await expect(page.locator("#rnw-solution-embed-mwssr")).toHaveCount(0);
+    await checkbox.check();
     await expect(page.locator("#rnw-solution-embed-mwssr")).toBeAttached();
   });
 
-  test("payment embed language follows the site locale", async ({ page }) => {
+  test("payment embed loads only after statutes agreement and follows the site locale", async ({ page }) => {
     // Stub the CDN module so no network is needed; capture the URL passed to render().
     await page.addInitScript(() => {
       const w = window as unknown as { SolutionEmbed?: unknown; __rnwUrl?: string };
@@ -80,12 +91,21 @@ test.describe("smoke: key pages", () => {
       };
     });
     const rnwUrl = () => page.evaluate(() => (window as unknown as { __rnwUrl?: string }).__rnwUrl);
+
     await page.goto("/de/members/");
+    expect(await rnwUrl()).toBeUndefined();
+    await page.locator(".statutes-gate__input").check();
     await expect.poll(rnwUrl).toContain("lng=de");
+
     await page.goto("/members/");
+    expect(await rnwUrl()).toBeUndefined();
+    await page.locator(".statutes-gate__input").check();
     await expect.poll(rnwUrl).toContain("lng=en");
+
     // The mwssr solution ships de/en only: fr/it/rm fall back to English.
     await page.goto("/fr/members/");
+    expect(await rnwUrl()).toBeUndefined();
+    await page.locator(".statutes-gate__input").check();
     await expect.poll(rnwUrl).toContain("lng=en");
   });
 

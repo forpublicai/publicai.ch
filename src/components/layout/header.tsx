@@ -9,14 +9,8 @@ import { chromeStrings } from "~/lib/chrome-strings";
 import type { MenuItemValue, Locale } from "~/lib/config";
 import { LanguageSwitcherRow } from "~/components/layout/language-switcher";
 
-// Map locale → old-site logo asset.
-const LOGO_BY_LOCALE: Record<Locale, string> = {
-  en: "/assets/logos/logo-switzerland-en.png",
-  de: "/assets/logos/logo-switzerland-de.png",
-  fr: "/assets/logos/logo-switzerland-fr.png",
-  it: "/assets/logos/logo-switzerland-it.png",
-  rm: "/assets/logos/logo-switzerland-rm.png",
-};
+// Consistent English "Public AI Switzerland" wordmark across all locales.
+const BRAND_LOGO = "/assets/logos/logo-switzerland-en.png";
 
 export function Header() {
   const config = getConfig();
@@ -76,7 +70,7 @@ export function Header() {
       <div className="site-header__mainrow">
         <div className="site-header__mainrow-inner">
           <a href={brandHref} className="site-header__brand" aria-label={brandAlt}>
-            <img src={LOGO_BY_LOCALE[currentLocale]} alt={brandAlt} className="site-header__logo" />
+            <img src={BRAND_LOGO} alt={brandAlt} className="site-header__logo" />
           </a>
           <nav className="site-header__nav" aria-label={chromeStrings.nav.main[currentLocale]}>
             <ul className="site-header__nav-list">
