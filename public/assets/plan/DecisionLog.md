@@ -149,3 +149,135 @@ The entries below were reconstructed on 2026-12-14 from the statutes, publicai.c
 **Reasoning:** The same people keep both plans, and the same checks catch the same mistakes. The hook makes the "same commit" rule in `CLAUDE.md` enforceable rather than remembered.
 **Alternatives rejected:** A publishing script like MOCSI's `publish.py`: there is no public destination yet (Q-20261214-05), so the skill stops at the checked export.
 **Source:** Josh Tan's request of 2026-12-23 ("follow the plan and skills as in MOCSI").
+
+## D-20260717-01: Postpone the founding assembly
+**Date:** 2026-07-17
+**Decided by:** Founding team, weekly meeting
+**Decision:** Move the founding assembly off its planned date of 11 August 2026. Daria Höhener found a new date with the notary; the co-op was founded on 28 August 2026 (D-20260828-01).
+**Reasoning:** Not enough of the people needed for the board could attend on 11 August, and the board's make-up was not yet settled. The team set itself 22 July to define it.
+**Alternatives rejected:** Founding on 11 August with whoever could attend.
+**Source:** kDrive, `Administration/01_Meeting Minutes/Board_Updates/old_structure`, minutes of 2026-07-17. Backfilled 2026-12-23.
+
+## D-20260817-01: Co-op email addresses after three months, unless the work needs one sooner
+**Date:** 2026-08-17
+**Decided by:** Founding team, weekly meeting
+**Decision:** New team members get a publicai.ch address after three months of work with the co-op, or earlier if their work needs one. On 2026-08-31 the board opened addresses for people already working on co-op tasks, at about CHF 10 per address a month.
+**Reasoning:** Each Infomaniak address costs money, and not everyone who joins stays.
+**Alternatives rejected:** An address for everyone on joining.
+**Source:** kDrive minutes of 2026-08-17 and 2026-08-31. Backfilled 2026-12-23.
+
+## D-20260828-06: OpenCollective is for fundraising, not membership fees
+**Date:** 2026-08-28
+**Decided by:** Board, first meeting after founding
+**Decision:** The co-op does not collect membership fees through OpenCollective. Fundraising (money for specific projects) and membership (shares) are kept separate from now on, and supporters are told clearly which one they are giving to. A separate payment provider handles shares (RaiseNow was later chosen with Bexio, see D-20261222-01).
+**Reasoning:** OpenCollective does not collect the name, address and phone number the co-op legally needs for its member register. Its sign-up called a donation a first step "to become a member", which was misleading. Stripe's cut also meant CHF 96 arrived for every CHF 100. The board valued OpenCollective's transparency (everyone can see who gave) and kept the option to convert past contributions into shares (D-20261221-01).
+**Alternatives rejected:** Collecting shares through OpenCollective.
+**Source:** kDrive minutes of 2026-08-28 ("after founding"). Backfilled 2026-12-23.
+
+## D-20260828-07: Start with shared documents for decision-making; choose a tool later
+**Date:** 2026-08-28
+**Decided by:** Board, first meeting after founding
+**Decision:** Record roles and decisions in shared documents for now, and move to a dedicated tool later.
+**Reasoning:** Keep it simple while the team is small.
+**Alternatives rejected:** Circles or Peerdom (tools for role-based organisations), proposed by Friedemann Bürgel.
+**Source:** kDrive minutes of 2026-08-28. Backfilled 2026-12-23.
+
+## D-20261005-01: Full-group meetings every two weeks, cluster meetings in between
+**Date:** 2026-10-05
+**Decided by:** Board (proposed by Daria Höhener)
+**Decision:** Replace the weekly meeting with a full founding-group meeting every two weeks, where cluster leads report. Each cluster (Marketing, Data & Flywheel, Finance, Governance & Legal, Partnerships, Community, Product, HR) meets on its own as needed in between.
+**Reasoning:** Monday afternoons no longer worked for several people, and the weekly meeting covered detail that belongs in the clusters.
+**Alternatives rejected:** Keeping the weekly Monday meeting.
+**Source:** kDrive minutes of 2026-10-05. Backfilled 2026-12-23. D-20261018-01 then set the written-update format for these meetings.
+
+
+## D-20261116-01: Curate the 14 December Kosmopolitiks evening
+**Date:** 2026-11-16
+**Decided by:** Board, plenary
+**Decision:** Accept the invitation to curate a 90 to 120 minute programme on the political economy of AI at Kraftwerk Zurich on 14 December 2026, and use it as a first gathering of co-op members. Prashanth Kanduri and Katka Letzing organise it.
+**Reasoning:** A public stage, and a chance to bring members together for the first time.
+**Alternatives rejected:** Declining.
+**Source:** kDrive plenary minutes of 2026-11-16. Backfilled 2026-12-23. The event ran as "What if AI belonged to all of us?" (`status/history.md`).
+
+## D-20261202-01: Hiring decisions wait until January 2027
+**Date:** 2026-12-02
+**Decided by:** Board, plenary
+**Decision:** Tell open applicants the co-op will reply in January, and ask them to join the co-op in the meantime. HR decisions wait until an HR owner is in place. Juan Fortun was the exception (D-20261214-01).
+**Reasoning:** No one owns HR, and the board has no rules yet for paid and unpaid work (Q-20261102-01).
+**Alternatives rejected:** Deciding on each application as it comes in.
+**Source:** kDrive plenary minutes of 2026-12-02. Backfilled 2026-12-23.
+
+## D-20261207-01: Marketing decisions sit with the marketing circle
+**Date:** 2026-12-07
+**Decided by:** Marketing cluster (Cornelia Wolfenstädter, Daria Höhener, Jürg Stuker, Katka Letzing), reported to the plenary on 2026-12-21
+**Decision:** Design and content decisions on the website, flyers, roll-ups, social media, newsletter, merchandise and presentations are made in the marketing circle. Two of its members can decide. The rest of the team is informed, and asked for feedback only when the circle wants it.
+**Reasoning:** Fewer requests for feedback to everyone, and faster decisions.
+**Alternatives rejected:** Asking the whole plenary for feedback on each item (the earlier practice).
+**Source:** kDrive marketing minutes of 2026-12-07; plenary pre-read of 2026-12-21. Backfilled 2026-12-23.
+
+## D-20261221-02: Annual accounts are a minimal statement in Bexio; no audit for now
+**Date:** 2026-12-21
+**Decided by:** Board, plenary, on the finance lead's advice (Friedemann Bürgel)
+**Decision:** The financial year is the calendar year. The co-op prepares a minimal annual statement in Bexio. It does not appoint an auditor (Revision) for now. Friedemann Bürgel drafts a 2027 budget for a coming meeting.
+**Reasoning:** The co-op is small enough not to need an audit at present.
+**Alternatives rejected:** An audited statement.
+**Source:** kDrive plenary minutes of 2026-12-21. Backfilled 2026-12-23.
+
+## D-20261221-03: Approach Infomaniak about a partnership
+**Date:** 2026-12-21
+**Decided by:** Board, plenary (raised by Daria Höhener)
+**Decision:** Friedemann Bürgel and Josh Tan talk to Infomaniak; Oleg Lavrovsky drafts the email. The pitch is integration and distribution, for example Infomaniak as a provider in a product bundle, or the co-op joining its reseller programme.
+**Reasoning:** The co-op spends more on Infomaniak every month. The idea of an Infomaniak sponsorship had been on the list since 2026-08-28.
+**Dissent:** Some at the plenary doubted Infomaniak would want to partner, since it runs its own AI assistant (Euria) and may see the co-op as a competitor.
+**Alternatives rejected:** Daria Höhener approaching Infomaniak alone.
+**Source:** kDrive minutes of 2026-08-28, 2026-10-26 and 2026-12-21. Backfilled 2026-12-23.
+
+## D-20261221-04: The SNAD paper can be shared publicly
+**Date:** 2026-12-21
+**Decided by:** Board, plenary (asked by Cornelia Wolfenstädter of the SNAD leads)
+**Decision:** The co-op may communicate the SNAD interim report and pre-print widely. In future the research leads give a clear go as soon as a result may be communicated.
+**Reasoning:** Without an explicit go, news of the paper had been "dripping" out slowly.
+**Source:** kDrive plenary minutes of 2026-12-21. Backfilled 2026-12-23.
+
+## D-20261221-05: A small group drafts the business model by the end of January
+**Date:** 2026-12-21
+**Decided by:** Board, plenary (proposal from the business model group)
+**Decision:** Josh Tan, Daria Höhener and Cornelia Wolfenstädter write the business model in a shared document, one after another, and present it by the end of January 2027 for everyone's feedback. They publish minutes of each working session.
+**Reasoning:** A small group reaches a "90% version" faster than the full board.
+**Alternatives rejected:** Drafting in the full plenary. An earlier business model summary was put to the board on 2026-10-05, to be adopted as the shared view for the first phase if no one added input; the minutes do not record whether it was.
+**Source:** kDrive minutes of 2026-10-05 and plenary pre-read of 2026-12-21. Backfilled 2026-12-23.
+Bears on Q-20261207-01, which stays open.
+
+## D-20261223-03: The kDrive move was decided on 28 August
+**Date:** 2026-12-23
+**Decided by:** Correction from the kDrive minutes
+**Decision:** The decision to keep working files at Infomaniak was taken at the first board meeting after founding, 2026-08-28, and carried out by 2026-09-10. Recorded reason: "we don't want to compete with inference providers, we want to complement them."
+**Source:** kDrive minutes of 2026-08-28.
+**Revises:** D-20260910-01
+
+## D-20261223-04: The plan repository reads the team's kDrive
+**Date:** 2026-12-23
+**Decided by:** Josh Tan
+**Decision:** The board's minutes and working documents on kDrive are a source for this repository, read through an Infomaniak API token tied to Josh Tan's co-op account. Nothing is written back to kDrive. Personal data from kDrive (applications, ID scans, member lists) is not copied here.
+**Reasoning:** The board keeps its minutes on kDrive (D-20260910-01), and the Slack record alone missed decisions taken in meetings.
+**Alternatives rejected:** Slack only, or downloading files by hand.
+**Source:** This session.
+
+## D-20261223-05: The CRM moves to kDrive; the movement gets an organization-level sheet
+**Date:** 2026-12-23
+**Decided by:** Josh Tan
+**Decision:** The co-op's CRM lives on the team's kDrive at `Common documents/Public AI CH/Administration/CRM`, readable by everyone with access to the team folder. It holds the README, instructions, the contacts workbook, and the Slack and minutes digests. The team's existing contact sheets (members and prospects, PR contacts, ZHAW interviews, HR trackers) stay as their owners keep them and are linked from the CRM, not merged or changed. The Google Drive copy of 23 December is superseded. The wider Public AI movement, which can read the shared Google Drive folder, is to get a separate sheet of organization-level relationships with no personal notes.
+**Reasoning:** The board keeps its minutes and working files on kDrive (D-20260910-01), and agents can now reach it (D-20261223-04). The shared Google Drive folder is open to all Public AI core contributors, so private notes do not belong there. The data matters more than the structure, which will change as the co-op does.
+**Alternatives rejected:** Keeping the CRM in Google Drive. Merging the team's existing sheets into one CRM workbook, which would disrupt the people who keep them.
+**Source:** This session.
+**Answers:** Q-20261223-01
+**Revises:** D-20261223-01
+
+## D-20261223-06: Keep a Google Drive replica of the CRM for the wider movement
+**Date:** 2026-12-23
+**Decided by:** Josh Tan
+**Decision:** The Google Drive copy of the CRM stays, as a maintained replica of the kDrive copy, in the `CRM` folder of the "Public AI Switzerland" Google Drive folder. kDrive remains the primary copy; new records go there first and are copied to the replica in the same session. Josh Tan decides who the replica is shared with.
+**Reasoning:** Public AI wants more sharing and cross-access of CRMs across its chapters and projects, as part of movement-wide technology. Public AI Switzerland working in kDrive does not rule out a replica elsewhere.
+**Alternatives rejected:** Retiring the Google Drive copy (D-20261223-05 as first written); a separate, thinner sheet of organization-level relationships only.
+**Source:** This session.
+**Revises:** D-20261223-05

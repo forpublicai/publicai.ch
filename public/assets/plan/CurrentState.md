@@ -1,6 +1,6 @@
 # Current state
 
-Updated 2026-12-23. Derived from `DecisionLog.md` (through D-20261223-02), `status/discussions.md` and the plan files. Update it in the same commit as any decision.
+Updated 2026-12-23. Derived from `DecisionLog.md` (through D-20261223-06), `status/discussions.md` and the plan files. Update it in the same commit as any decision.
 
 ## In one paragraph
 
@@ -14,16 +14,21 @@ Public AI Switzerland is a member-owned cooperative in Köniz, founded on 28 Aug
 | Membership | Two shares of CHF 50; one member, one vote; no repayment on leaving | D-20260828-02 |
 | R&D fund | At least CHF 50 a year per member from year two; the assembly allocates it | D-20260828-03 |
 | Board | Six members; any two sign jointly | D-20260828-04 |
-| Working files | Infomaniak kDrive | D-20260910-01 |
+| Working files | Infomaniak kDrive, decided 28 August | D-20260910-01, D-20261223-03 |
+| Payments | Shares are not collected through OpenCollective; fundraising and membership kept apart | D-20260828-06 |
 | Bank | PostFinance, open since 10 November 2026 | D-20261013-01 |
-| Meetings | Every two weeks; written cluster updates beforehand, meeting time for decisions | D-20261018-01 |
+| Meetings | Full group every two weeks, clusters in between; written updates beforehand, meeting time for decisions | D-20261005-01, D-20261018-01 |
+| Marketing decisions | Made in the marketing circle; two members can decide | D-20261207-01 |
+| Hiring | On hold until January 2027, except the design fellow | D-20261202-01 |
 | Governance workshop | One day with an outside moderator, February 2027 | D-20261211-01 |
 | Design fellow | Juan Fortun, from January 2027, a Public AI fellowship | D-20261214-01 |
 | PR and social media | Cosima Lang, volunteer | D-20261215-01 |
 | Account security | Two-factor sign-in on Infomaniak | D-20261215-02 |
 | OpenCollective supporters | Invited to join; free for those who already gave | D-20261221-01 |
-| Accounting | Bexio for now; costs reviewed before new commitments | D-20261222-01 |
-| Records | Conversations in a Drive CRM outside this repository; MOCSI's skill, hook and deck format | D-20261223-01, D-20261223-02 |
+| Accounting | Bexio for now; costs reviewed before new commitments; financial year is the calendar year; minimal annual statement, no audit for now | D-20261222-01, D-20261221-02 |
+| Business model process | Josh Tan, Daria Höhener and Cornelia Wolfenstädter draft it; version for feedback by end of January 2027 | D-20261221-05 |
+| Infomaniak | Friedemann Bürgel and Josh Tan approach it about a partnership | D-20261221-03 |
+| Records | Conversations in a CRM on kDrive, with a replica in Google Drive for the wider movement, outside this repository (D-20261223-05, D-20261223-06); MOCSI's skill, hook and deck format; kDrive minutes read as a source | D-20261223-01, D-20261223-02, D-20261223-04 |
 
 ## Proposed, not decided
 
@@ -43,9 +48,10 @@ About CHF 14k in the bank (early December 2026, unverified). No revenue. Recurri
 ## Biggest open questions
 
 1. Bridge raise size and instrument (Q-20261202-01), and whether the business model comes first (Q-20261207-01).
-2. Who fills the first paid role, and on what terms (Q-20261122-01).
-3. Whether and when to form an operating company under the co-op (Q-20261202-02).
-4. Prices, and what a member gets (Q-20261201-02, Q-20261201-04).
-5. Why new members' payments are not arriving (`status/discussions.md`).
+2. When to switch the chat to Current AI's Alpha stack, given questions about Current AI's funders (Q-20261221-02).
+3. Who fills the first paid role, and on what terms (Q-20261122-01).
+4. Whether and when to form an operating company under the co-op (Q-20261202-02).
+5. Prices, and what a member gets (Q-20261201-02, Q-20261201-04).
+6. Why new members' payments are not arriving (`status/discussions.md`).
 
 All open questions: `OpenQuestions.md`.

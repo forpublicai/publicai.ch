@@ -45,6 +45,12 @@ Template:
 **Owner:** Board, finance cluster
 **Context:** Two accounting bills were approved after the fact, with a request to review services and their cost before future commitments (D-20261222-01). Infomaniak invoices are auto-approved up to CHF 50 a month. There is no written spending rule.
 
+
+## Q-20261221-04: How do we share account passwords?
+**Raised:** 2026-12-21
+**Owner:** Daria Höhener
+**Context:** Infomaniak offers no password manager. The plenary suggested two people keep each shared login (for example the social media accounts) in a password manager of their choice. Not decided. Source: kDrive plenary minutes of 2026-12-21.
+
 ## People
 
 ## Q-20261122-01: Who fills the first paid role, on what terms, and from which budget?
@@ -60,17 +66,28 @@ Template:
 ## Q-20261102-01: How do we decide which roles are paid?
 **Raised:** 2026-11-02
 **Owner:** Board
-**Context:** Feedback from a volunteer whose engagement ended: the criteria for paid versus unpaid roles were unclear, the work is mostly online, and tasks were not spelled out. Cornelia Wolfenstädter asked the board to align on open job postings, or take them offline, until the criteria are written down. Fellows are paid by Public AI's nonprofit, not the co-op.
+**Context:** Feedback from a volunteer whose engagement ended: the criteria for paid versus unpaid roles were unclear, the work is mostly online, and tasks were not spelled out. Cornelia Wolfenstädter asked the board to align on open job postings, or take them offline, until the criteria are written down. Fellows are paid by Public AI's nonprofit, not the co-op. On 2026-12-02 the board noted it needs an HR owner, suggested adapting Amnesty International's model for paid and voluntary work, and put hiring on hold until January (D-20261202-01). On 2026-12-21 Cornelia Wolfenstädter proposed paying no one until the rule exists, and asked that the difference between paid and unpaid team members be explained to them directly.
 
 ## Q-20261202-04: Who answers hello@publicai.ch?
 **Raised:** 2026-12-02
 **Owner:** Board
-**Context:** The inbox forwards to the board. Cornelia Wolfenstädter has handled it for months; the board agreed to take turns but has not named the next person.
+**Context:** The inbox forwards to the board. Cornelia Wolfenstädter has handled it for months; the board agreed to take turns but has not named the next person. On 2026-11-16 Josh Tan and Oleg Lavrovsky took on a first version in which Apertus drafts the replies (kDrive plenary minutes).
 
 ## Q-20261211-01: When is the governance workshop?
 **Raised:** 2026-12-11
 **Owner:** Jürg Stuker
-**Context:** The moderator offers Wednesday 11 or Thursday 12 February 2027 (D-20261211-01).
+**Context:** The moderator offers Wednesday 11 or Thursday 12 February 2027 (D-20261211-01). On 2026-12-02 Jürg Stuker offered to propose January dates, weekends included. On 2026-12-21 the plenary asked whether the workshop, or a dinner, could bring the whole team together, fellows and volunteers included.
+
+
+## Q-20260828-01: Who is the co-op's lawyer?
+**Raised:** 2026-08-28
+**Owner:** Board (Jürg Stuker for legal matters)
+**Context:** The first board meeting after founding asked whether the lawyer who helped with the statutes is the right long-term counsel, and started a shortlist of others. Legal questions since then (an inference contract, membership terms, an operating company) have no named counsel. Source: kDrive minutes of 2026-08-28 and 2026-12-02.
+
+## Q-20260828-02: Do we set up an ethics board, and with what remit?
+**Raised:** 2026-08-28
+**Owner:** Jürg Stuker, with Jennifer Victoria Scurrell
+**Context:** On 2026-08-28 the board called an ethics board a priority, to be set up soon, but said it first had to define the problem it would solve. An advisory board was deprioritised. No later minutes record progress. Source: kDrive minutes of 2026-08-28.
 
 ## Product and pricing
 
@@ -99,12 +116,13 @@ Template:
 **Owner:** Board
 **Context:** Oleg Lavrovsky asked in #swiss-team. No answer yet.
 
-## Publishing
 
-## Q-20261223-01: Should the CRM move to kDrive with the team's other files?
-**Raised:** 2026-12-23
-**Owner:** Board
-**Context:** The CRM started in Google Drive because agents can reach Drive and not kDrive (D-20261223-01). The team's working files are on kDrive (D-20260910-01). Moving it would keep everything in one Swiss-hosted place but cut agents off until a kDrive connector exists.
+## Q-20261221-02: When do we switch the chat to Current AI's Alpha stack?
+**Raised:** 2026-12-21
+**Owner:** Josh Tan (product)
+**Context:** Alpha could run on the Swiss chat service now. Cornelia Wolfenstädter asked that the switch wait until Current AI states clearly who funds it: Google DeepMind is listed on its website as an "indirect (aligned)" funder, a press article said Google funds it, and the CEO did not name Google in a seminar. Josh Tan is Current AI's CTO (disclosed in `plan/team-and-roles.md`), so this needs a decision by others on the board. Source: kDrive plenary pre-read of 2026-12-21.
+
+## Publishing
 
 ## Q-20261214-05: Where does the published plan live?
 **Raised:** 2026-12-14
@@ -115,3 +133,8 @@ Template:
 **Raised:** 2026-12-14
 **Owner:** Board
 **Context:** Ten items are listed in `PUBLISHING.md` under "Before the first publication".
+
+## Q-20261221-03: Can we publish the ZHAW students' report?
+**Raised:** 2026-12-21
+**Owner:** Cornelia Wolfenstädter
+**Context:** The ZHAW business project on members and politicians ended with a presentation on 14 December. Its finding: develop the offer for co-op members, and drop politicians as a target group. Cornelia Wolfenstädter is asking ZHAW whether the report can go on the website. Source: kDrive plenary minutes of 2026-12-21.
